@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UBI CSA→Scale-I | Complete Interview Package | Vattiyoorkavu 564443</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+:root{
+  --navy:#081a36;--blue:#0c3679;--blue-mid:#1a56b0;--blue-light:#dbeafe;
+  --gold:#c8a64b;--gold-light:#f5d980;--gold-pale:#fdf6e3;
+  --green:#166534;--green-light:#dcfce7;--red:#b91c1c;--red-light:#fee2e2;
+  --teal:#0d6e6e;--teal-light:#ccfbf1;--purple:#6b21a8;--purple-light:#f3e8ff;
+  --orange:#9a3412;--orange-light:#ffedd5;--rose:#be185d;--rose-light:#fce7f3;
+  --grey:#f1f5f9;--text:#1e293b;--muted:#64748b;--border:#e2e8f0;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a1628;color:var(--text);min-height:100vh;}
+
+/* HEADER */
+.site-header{background:linear-gradient(135deg,#050f1f 0%,#081a36 50%,#102d60 100%);
+  border-bottom:3px solid var(--gold);padding:1rem;position:sticky;top:0;z-index:1000;
+  box-shadow:0 4px 20px rgba(0,0,0,.4);}
+.header-brand{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;}
+.header-logo{background:var(--gold);color:var(--navy);width:40px;height:40px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;flex-shrink:0;}
+.header-title{color:#fff;font-size:clamp(14px,2.5vw,20px);font-weight:800;line-height:1.2;}
+.header-sub{color:rgba(255,255,255,.55);font-size:11px;letter-spacing:.5px;}
+.header-badges{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.25rem;}
+.hbadge{background:rgba(200,166,75,.2);border:1px solid rgba(200,166,75,.4);color:var(--gold-light);
+  padding:2px 8px;border-radius:12px;font-size:10px;font-weight:700;}
+.hbadge.green{background:rgba(22,101,52,.25);border-color:rgba(22,163,74,.4);color:#86efac;}
+.hbadge.red{background:rgba(185,28,28,.2);border-color:rgba(220,38,38,.4);color:#fca5a5;}
+
+/* SEARCH BAR */
+.search-wrap{background:#0d2347;padding:.6rem 1rem;border-bottom:1px solid rgba(200,166,75,.2);}
+.search-input{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);
+  color:#fff;border-radius:8px;padding:.5rem 1rem;width:100%;font-size:13px;}
+.search-input::placeholder{color:rgba(255,255,255,.4);}
+.search-input:focus{outline:none;border-color:var(--gold);background:rgba(255,255,255,.1);}
+.search-results{position:absolute;background:#0d2347;border:1px solid var(--gold);
+  border-radius:8px;width:calc(100% - 2rem);max-height:300px;overflow-y:auto;z-index:999;
+  margin-top:4px;display:none;}
+.search-result-item{padding:.6rem 1rem;cursor:pointer;border-bottom:1px solid rgba(255,255,255,.06);
+  color:rgba(255,255,255,.8);font-size:12px;}
+.search-result-item:hover{background:rgba(200,166,75,.15);color:var(--gold-light);}
+.search-result-item .scat{color:var(--gold);font-size:10px;font-weight:700;margin-right:.4rem;}
+
+/* NAV TABS */
+.nav-wrap{background:#0d2347;border-bottom:1px solid rgba(200,166,75,.2);overflow-x:auto;
+  scrollbar-width:none;white-space:nowrap;position:sticky;top:72px;z-index:999;}
+.nav-wrap::-webkit-scrollbar{display:none;}
+.nav-tabs-main{display:inline-flex;min-width:100%;padding:0 .5rem;}
+.nav-tab{background:none;border:none;color:rgba(255,255,255,.5);padding:.7rem .9rem;
+  font-size:11px;font-weight:700;letter-spacing:.3px;cursor:pointer;white-space:nowrap;
+  border-bottom:3px solid transparent;transition:.2s;display:inline-flex;align-items:center;gap:.35rem;}
+.nav-tab:hover{color:rgba(255,255,255,.85);}
+.nav-tab.active{color:var(--gold);border-bottom-color:var(--gold);}
+.nav-tab .tab-icon{font-size:13px;}
+
+/* MAIN */
+.main-content{max-width:1100px;margin:0 auto;padding:1.25rem .75rem 3rem;}
+.tab-section{display:none;}
+.tab-section.active{display:block;}
+
+/* BRANCH BANNER */
+.branch-banner{background:linear-gradient(90deg,var(--blue),var(--blue-mid));
+  border-radius:12px;padding:1rem 1.25rem;margin-bottom:1.25rem;
+  border:1px solid rgba(200,166,75,.3);}
+.branch-banner h3{color:#fff;font-size:14px;font-weight:800;margin-bottom:.5rem;}
+.kpi-row{display:flex;flex-wrap:wrap;gap:.5rem;}
+.kpi-pill{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  color:#fff;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:600;}
+.kpi-pill.above{background:rgba(22,163,74,.2);border-color:#86efac;color:#86efac;}
+.kpi-pill.below{background:rgba(185,28,28,.2);border-color:#fca5a5;color:#fca5a5;}
+.kpi-pill.warn{background:rgba(234,179,8,.2);border-color:#fcd34d;color:#fcd34d;}
+
+/* CARDS */
+.card{background:#fff;border-radius:12px;padding:1.25rem;margin-bottom:1rem;
+  box-shadow:0 1px 4px rgba(0,0,0,.07);}
+.card.gold{border-left:4px solid var(--gold);}
+.card.blue{border-left:4px solid var(--blue-mid);}
+.card.green{border-left:4px solid var(--green);}
+.card.red{border-left:4px solid var(--red);}
+.card.teal{border-left:4px solid var(--teal);}
+.card.purple{border-left:4px solid var(--purple);}
+.card.orange{border-left:4px solid var(--orange);}
+.card.rose{border-left:4px solid var(--rose);}
+.card-title{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:.75rem;
+  display:flex;align-items:center;gap:.5rem;}
+.card-title .ci{width:28px;height:28px;border-radius:7px;display:flex;align-items:center;
+  justify-content:center;font-size:14px;flex-shrink:0;}
+.ci-gold{background:rgba(200,166,75,.15);}
+.ci-blue{background:rgba(12,54,121,.1);}
+.ci-green{background:rgba(22,163,74,.1);}
+.ci-red{background:rgba(185,28,28,.1);}
+.ci-teal{background:rgba(13,110,110,.1);}
+.ci-purple{background:rgba(107,33,168,.1);}
+
+/* STAT GRID */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.75rem;margin-bottom:1rem;}
+.stat-card{background:#fff;border-radius:10px;padding:1rem;text-align:center;
+  box-shadow:0 1px 3px rgba(0,0,0,.07);}
+.stat-card.above{border-top:3px solid var(--green);}
+.stat-card.below{border-top:3px solid var(--red);}
+.stat-card.gold{border-top:3px solid var(--gold);}
+.stat-val{font-size:clamp(15px,2.5vw,22px);font-weight:900;color:var(--blue);margin-bottom:2px;}
+.stat-label{font-size:10px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+.stat-growth{font-size:11px;font-weight:700;margin-top:3px;}
+.stat-growth.up{color:var(--green);}
+.stat-growth.down{color:var(--red);}
+
+/* Q&A */
+.qa-item{border-radius:10px;margin-bottom:.6rem;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);}
+.qa-question{background:var(--navy);color:#fff;padding:.75rem 1rem;cursor:pointer;
+  display:flex;align-items:center;gap:.6rem;user-select:none;transition:.2s;}
+.qa-question:hover{background:var(--blue);}
+.qa-q-num{background:var(--gold);color:var(--navy);min-width:26px;height:26px;border-radius:6px;
+  display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;flex-shrink:0;}
+.qa-q-text{flex:1;font-size:13px;font-weight:700;line-height:1.35;}
+.qa-chevron{font-size:11px;opacity:.6;transition:.3s;flex-shrink:0;}
+.qa-answer{background:#fff;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;}
+.qa-answer.open{max-height:2000px;padding:1rem;}
+.qa-answer p{font-size:13px;line-height:1.75;margin-bottom:.5rem;color:var(--text);}
+.qa-answer p:last-child{margin-bottom:0;}
+.qa-answer ul{padding-left:1.1rem;margin:.4rem 0;}
+.qa-answer li{font-size:13px;line-height:1.7;margin-bottom:.2rem;}
+.qa-answer .ans-label{font-size:10px;font-weight:900;letter-spacing:2px;
+  text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;display:block;}
+.cat-badge{display:inline-flex;align-items:center;padding:2px 8px;border-radius:10px;
+  font-size:10px;font-weight:700;margin-right:.35rem;letter-spacing:.3px;}
+.cat-digital{background:#dbeafe;color:#1d4ed8;}
+.cat-banking{background:#dcfce7;color:#166534;}
+.cat-credit{background:#fce7f3;color:#9d174d;}
+.cat-hr{background:#f3e8ff;color:#6b21a8;}
+.cat-scheme{background:#ffedd5;color:#9a3412;}
+.cat-npa{background:#fee2e2;color:#991b1b;}
+.cat-current{background:#ccfbf1;color:#0d6e6e;}
+
+/* TABLES */
+.data-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:.5rem;overflow-x:auto;display:block;}
+.data-table th{background:var(--navy);color:var(--gold);padding:8px 10px;text-align:left;
+  font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;}
+.data-table td{padding:7px 10px;border-bottom:1px solid var(--border);vertical-align:top;}
+.data-table tr:nth-child(even) td{background:#f8fafc;}
+.data-table td.good{color:var(--green);font-weight:700;}
+.data-table td.warn{color:var(--orange);font-weight:700;}
+.data-table td.bad{color:var(--red);font-weight:700;}
+.table-wrap{overflow-x:auto;border-radius:8px;margin-bottom:.75rem;}
+
+/* KEY FACTS */
+.kf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.5rem;margin-top:.5rem;}
+.kf{background:var(--gold-pale);border-radius:8px;padding:.6rem .75rem;border-left:3px solid var(--gold);}
+.kf strong{display:block;font-size:12px;font-weight:800;color:var(--navy);margin-bottom:2px;}
+.kf span{font-size:11.5px;color:var(--muted);}
+
+/* SCHEME BLOCKS */
+.scheme-card{background:#fff;border-radius:12px;margin-bottom:1rem;overflow:hidden;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);}
+.scheme-header{padding:.85rem 1.1rem;color:#fff;display:flex;align-items:center;gap:.6rem;}
+.scheme-header h3{font-size:15px;font-weight:800;margin:0;}
+.scheme-header .scheme-sub{font-size:11px;opacity:.8;margin-top:2px;}
+.scheme-body{padding:0;}
+.scheme-row{display:grid;grid-template-columns:minmax(120px,35%) 1fr;border-bottom:1px solid #f1f5f9;}
+.scheme-row:last-child{border-bottom:none;}
+.scheme-key{background:#f8fafc;padding:.55rem .85rem;font-size:11.5px;font-weight:700;
+  color:var(--navy);border-right:1px solid var(--border);}
+.scheme-val{padding:.55rem .85rem;font-size:11.5px;color:var(--text);line-height:1.55;}
+.scheme-val strong{color:var(--navy);}
+
+/* PRODUCTS GRID */
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.6rem;margin-top:.6rem;}
+.prod-card{background:#f8faff;border:1px solid var(--border);border-radius:9px;padding:.8rem;
+  transition:.2s;cursor:default;}
+.prod-card:hover{border-color:var(--gold);background:var(--gold-pale);}
+.prod-code{display:inline-block;background:var(--navy);color:var(--gold);font-family:monospace;
+  font-size:10px;padding:2px 7px;border-radius:4px;margin-bottom:.35rem;}
+.prod-name{font-size:12.5px;font-weight:800;color:var(--navy);margin-bottom:.25rem;}
+.prod-desc{font-size:11.5px;color:var(--muted);line-height:1.55;}
+
+/* INFO BOXES */
+.info-box{border-radius:8px;padding:.75rem;margin:.4rem 0;display:flex;gap:.6rem;align-items:flex-start;}
+.info-box.tip{background:var(--green-light);border-left:3px solid var(--green);}
+.info-box.warn{background:#fff7ed;border-left:3px solid var(--orange);}
+.info-box.danger{background:var(--red-light);border-left:3px solid var(--red);}
+.info-box.info{background:var(--blue-light);border-left:3px solid var(--blue-mid);}
+.info-box .ib-icon{font-size:16px;flex-shrink:0;margin-top:1px;}
+.info-box p{font-size:12.5px;line-height:1.65;color:var(--text);}
+
+/* CHECKLIST */
+.checklist{list-style:none;padding:0;}
+.checklist li{padding:.45rem 0;border-bottom:1px solid var(--border);font-size:13px;
+  display:flex;align-items:flex-start;gap:.5rem;line-height:1.55;}
+.checklist li::before{content:'✓';color:var(--green);font-weight:900;flex-shrink:0;}
+
+/* SECTION LABEL */
+.sec-label{font-size:10px;font-weight:900;letter-spacing:3px;text-transform:uppercase;
+  color:var(--blue-mid);margin-bottom:.35rem;}
+.sec-heading{font-size:clamp(20px,3vw,26px);font-weight:900;color:var(--navy);
+  margin-bottom:1.25rem;line-height:1.2;}
+
+/* TIMELINE */
+.timeline{position:relative;padding-left:1.75rem;}
+.timeline::before{content:'';position:absolute;left:8px;top:8px;bottom:0;
+  width:2px;background:linear-gradient(180deg,var(--gold),var(--blue-mid));}
+.tl-item{position:relative;margin-bottom:1.1rem;}
+.tl-dot{position:absolute;left:-1.5rem;top:4px;width:13px;height:13px;border-radius:50%;
+  background:var(--gold);border:2px solid #fff;box-shadow:0 0 0 2px var(--gold);}
+.tl-year{font-size:10px;font-weight:900;color:var(--gold);letter-spacing:1px;margin-bottom:2px;}
+.tl-text{font-size:13px;line-height:1.7;}
+
+/* PERSONS */
+.person-card{background:#f8faff;border:1px solid var(--border);border-radius:10px;padding:.9rem;}
+.person-name{font-weight:800;font-size:14px;color:var(--navy);margin-bottom:2px;}
+.person-title{font-size:10px;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:.5px;margin-bottom:.5rem;}
+.person-bio{font-size:11.5px;color:var(--muted);line-height:1.6;}
+
+/* COMPARISON TABLE (scheme comparison) */
+.comp-table{width:100%;border-collapse:collapse;font-size:11.5px;min-width:600px;}
+.comp-table th{background:var(--navy);color:var(--gold);padding:7px 8px;font-size:10.5px;font-weight:700;text-transform:uppercase;}
+.comp-table td{padding:6px 8px;border-bottom:1px solid #e5e7eb;vertical-align:top;}
+.comp-table tr:nth-child(even) td{background:#f8fafc;}
+.comp-table .scheme-name{font-weight:800;color:var(--navy);}
+
+/* RAPID FIRE */
+.rf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.5rem;}
+.rf-card{background:#fff;border-radius:8px;padding:.65rem .85rem;border-left:3px solid var(--gold);
+  display:flex;flex-direction:column;gap:.2rem;}
+.rf-q{font-size:11px;font-weight:800;color:var(--navy);}
+.rf-a{font-size:11.5px;color:var(--text);line-height:1.55;}
+
+/* INTRO BLOCK */
+.intro-block{background:#eef3fb;border:1px solid #c7d9f0;border-radius:10px;padding:1rem;
+  font-size:13px;line-height:1.85;margin-bottom:.75rem;}
+
+/* DOS DONTS */
+.dd-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;}
+@media(max-width:576px){.dd-grid{grid-template-columns:1fr;}}
+.dos-box{background:var(--green-light);border:1px solid #86efac;border-radius:10px;padding:.9rem;}
+.dont-box{background:var(--red-light);border:1px solid #fca5a5;border-radius:10px;padding:.9rem;}
+.dos-box h5,.dont-box h5{font-size:13px;margin-bottom:.6rem;}
+.dos-box h5{color:#14532d;} .dont-box h5{color:#991b1b;}
+.dos-box li,.dont-box li{font-size:12px;margin-bottom:.3rem;}
+
+/* CLOSING */
+.closing-card{background:linear-gradient(135deg,var(--navy),var(--blue));border-radius:14px;
+  padding:2rem;text-align:center;color:#fff;margin-top:.5rem;}
+.closing-card h3{color:var(--gold-light);font-size:18px;margin-bottom:.75rem;}
+.closing-card p{color:rgba(255,255,255,.8);font-size:13px;line-height:1.8;}
+
+/* BACK TO TOP */
+#btt{position:fixed;bottom:1.25rem;right:1.25rem;background:var(--gold);color:var(--navy);
+  width:42px;height:42px;border-radius:50%;border:none;font-size:18px;cursor:pointer;
+  box-shadow:0 4px 12px rgba(0,0,0,.3);display:none;z-index:999;transition:.2s;}
+#btt:hover{background:var(--gold-light);}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .main-content{padding:.75rem .5rem 2rem;}
+  .dd-grid{grid-template-columns:1fr;}
+  .stat-grid{grid-template-columns:repeat(2,1fr);}
+  .nav-tab{padding:.6rem .7rem;font-size:10px;}
+}
+@media(min-width:992px){
+  .prod-grid{grid-template-columns:repeat(3,1fr);}
+  .kf-grid{grid-template-columns:repeat(3,1fr);}
+}
+
+/* PRINT */
+@media print{
+  body{background:#fff;}
+  .site-header,.search-wrap,.nav-wrap,#btt{display:none !important;}
+  .tab-section{display:block !important;}
+  .qa-answer{max-height:none !important;padding:1rem !important;}
+  .card{box-shadow:none;border:1px solid #ddd;}
+}
+
+/* Highlight search match */
+.highlight{background:rgba(200,166,75,.35);border-radius:2px;padding:0 2px;}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="site-header">
+  <div class="header-brand">
+    <div class="header-logo">UBI</div>
+    <div>
+      <div class="header-title">CSA → Scale-I | Complete Interview Package</div>
+      <div class="header-sub">Vattiyoorkavu 564443 · ZO Ernakulam · AARAMBH 2026</div>
+      <div class="header-badges">
+        <span class="hbadge">EBLR 8.00%</span>
+        <span class="hbadge">Net Profit ₹18,697 Cr</span>
+        <span class="hbadge green">Retail ₹49.79 Cr ↑</span>
+        <span class="hbadge red">PSL Gap –₹17.14 Cr</span>
+        <span class="hbadge">Union EASE 11.11.2025</span>
+        <span class="hbadge">TEJAS: 02.04–30.09.2026</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SEARCH -->
+<div class="search-wrap" style="position:relative;">
+  <input type="text" class="search-input" id="searchInput" placeholder="🔍  Search anything — scheme, product, rate, law, term..." autocomplete="off">
+  <div class="search-results" id="searchResults"></div>
+</div>
+
+<!-- NAV TABS -->
+<div class="nav-wrap">
+  <div class="nav-tabs-main">
+    <button class="nav-tab active" onclick="showTab('intro')"><i class="bi bi-mic-fill tab-icon"></i>Self Intro</button>
+    <button class="nav-tab" onclick="showTab('history')"><i class="bi bi-bank tab-icon"></i>History</button>
+    <button class="nav-tab" onclick="showTab('leadership')"><i class="bi bi-people-fill tab-icon"></i>Leadership</button>
+    <button class="nav-tab" onclick="showTab('perf')"><i class="bi bi-bar-chart-fill tab-icon"></i>Performance</button>
+    <button class="nav-tab" onclick="showTab('sb')"><i class="bi bi-piggy-bank-fill tab-icon"></i>SB Products</button>
+    <button class="nav-tab" onclick="showTab('ca')"><i class="bi bi-building tab-icon"></i>CA Products</button>
+    <button class="nav-tab" onclick="showTab('msme')"><i class="bi bi-shop-window tab-icon"></i>MSME</button>
+    <button class="nav-tab" onclick="showTab('retail')"><i class="bi bi-house-fill tab-icon"></i>Retail Loans</button>
+    <button class="nav-tab" onclick="showTab('digital')"><i class="bi bi-phone-fill tab-icon"></i>Digital</button>
+    <button class="nav-tab" onclick="showTab('cards')"><i class="bi bi-credit-card-2-front-fill tab-icon"></i>Cards</button>
+    <button class="nav-tab" onclick="showTab('schemes')"><i class="bi bi-shield-fill-check tab-icon"></i>Govt Schemes</button>
+    <button class="nav-tab" onclick="showTab('tejas')"><i class="bi bi-trophy-fill tab-icon"></i>TEJAS</button>
+    <button class="nav-tab" onclick="showTab('practical')"><i class="bi bi-scale tab-icon"></i>Practical</button>
+    <button class="nav-tab" onclick="showTab('npa')"><i class="bi bi-exclamation-triangle-fill tab-icon"></i>NPA</button>
+    <button class="nav-tab" onclick="showTab('hr')"><i class="bi bi-chat-square-heart-fill tab-icon"></i>HR Q&A</button>
+    <button class="nav-tab" onclick="showTab('tips')"><i class="bi bi-lightbulb-fill tab-icon"></i>Tips</button>
+  </div>
+</div>
+
+<div class="main-content">
+
+<!-- ══════════ INTRO ══════════ -->
+<div class="tab-section active" id="tab-intro">
+  <div class="sec-label">Section 01</div>
+  <h2 class="sec-heading">Branch KPIs + Self Introduction</h2>
+
+  <div class="branch-banner">
+    <h3>📍 Vattiyoorkavu Branch | Code 564443 | Thiruvananthapuram, Kerala</h3>
+    <div class="kpi-row">
+      <span class="kpi-pill">Total Deposit: ₹106.31 Cr | Target ₹120.26 Cr</span>
+      <span class="kpi-pill below">Gap: –₹19.56 Cr</span>
+      <span class="kpi-pill">Gross Advance: ₹73.86 Cr | Target ₹81.37 Cr</span>
+      <span class="kpi-pill above">Retail: ₹49.79 Cr (Target ₹40.19 Cr) +₹17.96 Cr 🌟</span>
+      <span class="kpi-pill warn">PSL: ₹21.98 Cr (Target ₹39.4 Cr) –₹17.14 Cr ⚠</span>
+      <span class="kpi-pill above">NPA: ₹1.66 Cr ✓</span>
+      <span class="kpi-pill">Union Home: ₹25.87 Cr</span>
+      <span class="kpi-pill">MSME: ₹10.99 Cr</span>
+    </div>
+  </div>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">🎤</div>Complete Self Introduction — 2 Minutes</div>
+    <div class="intro-block">
+      <strong>"Good morning / Good afternoon, Respected Members of the Panel."</strong><br><br>
+      My name is <strong>[YOUR FULL NAME]</strong>. I am currently serving as a Customer Service Associate at Union Bank of India's <strong>Vattiyoorkavu Branch</strong> (Code 564443), Thiruvananthapuram, Kerala, under the <strong>Ernakulam Zone</strong> headed by GM Shri S. Sakthivel.<br><br>
+      <strong>Branch performance (March 2026):</strong> Total Deposits ₹106.31 Cr and Gross Advances ₹73.86 Cr. Our <strong>retail advances are ₹17.96 Cr above target</strong> — driven by our home loan portfolio of ₹25.87 Cr. Our NPA of ₹1.66 Cr is well-contained. I am actively working to bridge our priority sector gap of ₹17.14 Cr through KCC drives, PM Vishwakarma, SHG linkage and PM Suryaghar loans.<br><br>
+      I have handled account opening, KYC compliance, NEFT/RTGS/IMPS, FD/RD creation, PMJJBY/PMSBY enrollment, digital onboarding on Union EASE, Debit Card and FASTag issuance, and customer grievance redressal.<br><br>
+      I hold a <strong>[Degree in Subject from University]</strong>. I have [passed / am pursuing] JAIIB/CAIIB. As Scale-I officer, I aspire to drive business targets, mentor staff, and champion digital adoption — committed to our motto: <strong>"Business First, Compliance Always."</strong>
+    </div>
+    <div class="info-box tip"><div class="ib-icon">💡</div><p>The panel WILL ask about your PSL gap (–₹17.14 Cr). Have a specific plan ready: KCC camps, PM Vishwakarma, MSME loans, SHG linkage, education loans, PM Suryaghar solar.</p></div>
+    <div class="info-box warn"><div class="ib-icon">⚠</div><p>CASA % = ₹27.82 Cr ÷ ₹106.31 Cr ≈ 26.2% vs bank average 35.20%. Be ready with a CASA improvement plan.</p></div>
+  </div>
+
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card green">
+        <div class="card-title"><div class="ci ci-green">✅</div>5 Key Strengths to Mention</div>
+        <ul class="checklist">
+          <li>Customer-centric — resolved [X] complaints without escalation</li>
+          <li>Digital champion — onboarded [Y] customers to Union EASE</li>
+          <li>Detail-oriented — zero KYC/compliance lapses in my tenure</li>
+          <li>Data-driven — track My Diary KPIs weekly</li>
+          <li>Quick learner — mastered Union EASE features before most peers</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card blue">
+        <div class="card-title"><div class="ci ci-blue">📋</div>5-Year Vision (Answer)</div>
+        <ul class="checklist">
+          <li>Grow to Scale-II (AM/DM) — manage branch or credit vertical</li>
+          <li>Clear JAIIB and CAIIB certifications</li>
+          <li>Develop expertise in credit appraisal and MSME lending</li>
+          <li>Close our PSL gap and build sustainable CASA base</li>
+          <li>Contribute to UBI crossing ₹30 Lakh Cr business milestone</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ HISTORY ══════════ -->
+<div class="tab-section" id="tab-history">
+  <div class="sec-label">Section 02</div>
+  <h2 class="sec-heading">Bank History, Merger & Milestones</h2>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">📜</div>Union Bank of India — Timeline</div>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">11 NOVEMBER 1919</div><div class="tl-text"><strong>Founded</strong> in Mumbai by <strong>Seth Sitaram Poddar</strong> and associates. First Chairman: Shri S.N. Mazumdar. Registered as "The Union Bank of India Limited." Pledged to serve all communities.</div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">19 JULY 1969</div><div class="tl-text"><strong>Nationalized</strong> under Banking Companies (Acquisition and Transfer of Undertakings) Act — part of PM Indira Gandhi's historic 14-bank nationalization.</div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">16 MARCH 2008</div><div class="tl-text"><strong>First PSB to achieve 100% CBS</strong> (Core Banking Solution). Uses Finacle 10 by Infosys. Data Centre: Powai, Mumbai. DR Site: Bengaluru.</div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">1 APRIL 2020 — MERGER</div><div class="tl-text"><strong>Andhra Bank</strong> (est. 1923 by Dr. B.P. Sitaramayya, Machilipatnam) and <strong>Corporation Bank</strong> (est. 1906 by Khan Bahadur H.A. Kasim Sahib, Udupi) merged into Union Bank. Bank became <strong>5th largest PSB</strong> with 9,000+ branches. Challenges: CBS harmonization to Finacle 10, HR integration, product standardization, brand consolidation.</div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">11 NOVEMBER 2025</div><div class="tl-text"><strong>Union EASE</strong> (NextGen Banking App) launched on bank's 106th founding anniversary. 13 languages, container app with UPI + mobile banking. Also launched Union e-Biz for business customers. Opened 100 new branches in FY26.</div></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">31 MARCH 2026 — FY26</div><div class="tl-text">Record <strong>net profit ₹18,697 Cr</strong>. First time business crossed <strong>₹23.5 lakh crore</strong>. CASA ratio improved to 35.20% (+170 BPS). Capital Adequacy 18.10% vs 11.50% requirement. Highest-ever quarterly profit ₹5,316 Cr (Q4).</div></div>
+    </div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-title"><div class="ci ci-blue">🔗</div>The Merger — Q: "Tell me about the amalgamation"</div>
+    <div class="qa-item">
+      <div class="qa-question" onclick="toggleQA(this)">
+        <div class="qa-q-num">1</div>
+        <div class="qa-q-text"><span class="cat-badge cat-banking">History</span>Explain the merger of Andhra Bank and Corporation Bank with Union Bank</div>
+        <i class="bi bi-chevron-down qa-chevron"></i>
+      </div>
+      <div class="qa-answer">
+        <span class="ans-label">✦ Model Answer</span>
+        <p><strong>Effective 1 April 2020</strong>, the Government merged Andhra Bank and Corporation Bank into Union Bank under a mega consolidation that reduced PSBs from 27 to 12.</p>
+        <p><strong>Andhra Bank (1923):</strong> Founded by Dr. Bhogaraju Pattabhi Sitaramayya in Machilipatnam. Tagline "Where India Banks." ~2,885 branches.</p>
+        <p><strong>Corporation Bank (1906):</strong> Founded by Khan Bahadur H.A. Kasim Sahib in Udupi, Karnataka. Originally "Canara Banking Corporation." ~2,489 branches.</p>
+        <p><strong>Post-merger:</strong> India's 5th largest PSB. 9,000+ branches. The 4 key challenges addressed: (1) CBS migration to Finacle 10, (2) HR integration — service conditions, seniority, unions, (3) Product harmonization across 3 organizations, (4) Brand consolidation.</p>
+        <p>MD & CEO Shri Asheesh Pandey played a key role in this transformation. The bank has grown from strength to strength since — business now ₹23.85 lakh crore.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card green">
+    <div class="card-title"><div class="ci ci-green">🏛</div>Bank Identity at a Glance</div>
+    <div class="kf-grid">
+      <div class="kf"><strong>Founded</strong><span>11 November 1919, Mumbai</span></div>
+      <div class="kf"><strong>Founded by</strong><span>Seth Sitaram Poddar & associates</span></div>
+      <div class="kf"><strong>Nationalized</strong><span>19 July 1969</span></div>
+      <div class="kf"><strong>Headquarters</strong><span>Union Bank Bhavan, 239 Vidhan Bhavan Marg, Nariman Point, Mumbai 400021</span></div>
+      <div class="kf"><strong>Tagline</strong><span>"Good People to Bank With"</span></div>
+      <div class="kf"><strong>Internal Motto</strong><span>"Business First, Compliance Always"</span></div>
+      <div class="kf"><strong>Listed on</strong><span>BSE (532477) and NSE (UNIONBANK)</span></div>
+      <div class="kf"><strong>Govt Shareholding</strong><span>74.76% (Government of India)</span></div>
+      <div class="kf"><strong>CBS Software</strong><span>Finacle 10 by Infosys</span></div>
+      <div class="kf"><strong>First 100% CBS PSB</strong><span>16 March 2008</span></div>
+      <div class="kf"><strong>Data Centre</strong><span>Powai, Mumbai</span></div>
+      <div class="kf"><strong>DR Site</strong><span>Bengaluru</span></div>
+      <div class="kf"><strong>Andhra Bank (merged)</strong><span>Est. 1923 by Dr. B.P. Sitaramayya, Machilipatnam AP</span></div>
+      <div class="kf"><strong>Corporation Bank (merged)</strong><span>Est. 1906 by Khan Bahadur H.A. Kasim Sahib, Udupi Karnataka</span></div>
+      <div class="kf"><strong>EASE Reform</strong><span>EASE 8.0 (EASErise) — 4 Pillars, 16 Action Points — FY26</span></div>
+      <div class="kf"><strong>ZO Ernakulam (Your Zone)</strong><span>GM: Shri S. Sakthivel</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ LEADERSHIP ══════════ -->
+<div class="tab-section" id="tab-leadership">
+  <div class="sec-label">Section 03</div>
+  <h2 class="sec-heading">Board of Directors & Leadership</h2>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">👑</div>Managing Director & CEO</div>
+    <div class="person-card" style="border:2px solid var(--gold);">
+      <div class="person-name">Shri Asheesh Pandey</div>
+      <div class="person-title">MD & CEO — Union Bank of India</div>
+      <div class="person-bio">27+ years banking experience. Started career with erstwhile Corporation Bank. Former ED of Bank of Maharashtra and CGM of Union Bank. Mechanical Engineer + PG Finance & Marketing (IIM Bangalore). CAIIB. Tech-savvy leader who drove CBS harmonization during the 2020 merger. Launched Union EASE (11.11.2025) and Union e-Biz. Email: E-mdceo@unionbankofindia.bank.in | Tel: 022-49731656.</div>
+    </div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-title"><div class="ci ci-blue">👔</div>Executive Directors</div>
+    <div class="row g-2">
+      <div class="col-md-6"><div class="person-card"><div class="person-name">Shri Nitesh Ranjan</div><div class="person-title">ED (since 10 March 2021)</div><div class="person-bio">Drives digital transformation and balance sheet optimization. Former Head of Treasury, Chief Economist, CIO. PG Economics. Former board: NPCI, SUD Life, SWIFT India. IBA Steering Committee PSB Reforms.</div></div></div>
+      <div class="col-md-6"><div class="person-card"><div class="person-name">Shri Ramasubramanian S.</div><div class="person-title">ED (since 21 Nov 2022)</div><div class="person-bio">Ex-CGM Canara Bank. 25+ years in Corporate Credit, MSME, International. B.Sc + CAIIB. Led Hong Kong Branch of Canara Bank.</div></div></div>
+      <div class="col-md-6"><div class="person-card"><div class="person-name">Shri Sanjay Rudra</div><div class="person-title">ED (since 9 Oct 2023)</div><div class="person-bio">Ex-GM & CRO Bank of Maharashtra. 30+ years Credit, MSME, Risk. PG Physics + Financial Management (Welingkar). ISB + Kellogg Advanced Management. Spearheaded BoM turnaround.</div></div></div>
+      <div class="col-md-6"><div class="person-card"><div class="person-name">Shri Amresh Prasad</div><div class="person-title">Executive Director</div><div class="person-bio">Ex-CGM Punjab National Bank. 32+ years branch banking, Corporate Credit, Monitoring. B.Sc Chemistry + CAIIB.</div></div></div>
+    </div>
+  </div>
+
+  <div class="card green">
+    <div class="card-title"><div class="ci ci-green">🏛</div>Other Board Members</div>
+    <div class="row g-2">
+      <div class="col-md-6"><div class="person-card"><div class="person-name">Shri Rohan Chand Thakur</div><div class="person-title">Government Nominee Director</div><div class="person-bio">IAS (HP Cadre 2009). Director, Ministry of Finance (DFS). B.A. Economics (St. Stephen's Delhi). PG Management (IIM-A). Chevening Scholar (Oxford). MPA (Harvard Kennedy School).</div></div></div>
+      <div class="col-md-6"><div class="person-card"><div class="person-name">Shri Prakash Baliarsingh</div><div class="person-title">RBI Nominee Director (since 14 July 2023)</div><div class="person-bio">Ex-CGM Dept of Regulation RBI. 30+ years supervision. M.Sc Finance (Oxford Brookes). CAIIB. RBI Golden Jubilee Scholar.</div></div></div>
+      <div class="col-md-6"><div class="person-card"><div class="person-name">Smt. Priti Jay Rao</div><div class="person-title">Shareholder Director (till July 2027)</div><div class="person-bio">M.Sc Mathematics, IIT Bombay. 25+ years IT across 5 continents. Technology advocate in banking.</div></div></div>
+      <div class="col-md-6"><div class="person-card"><div class="person-name">Mr. Prakash Chandra Kandpal</div><div class="person-title">Shareholder Director (till July 2027)</div><div class="person-bio">36+ years SBI. Retired as DMD (Retail). Ex-MD & CEO SBI General Insurance. M.A. Economics (Kumaon) + MFM (Jamnalal Bajaj) + ISB Executive MBA.</div></div></div>
+    </div>
+  </div>
+
+  <div class="card teal">
+    <div class="card-title"><div class="ci ci-teal">🔑</div>Key Departmental Heads</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Name</th><th>Designation</th><th>Department</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Shri Asheesh Pandey</strong></td><td>MD & CEO</td><td>Bank Head</td></tr>
+          <tr><td>Shri Dhirendra Jain</td><td>CFO (Scale 7)</td><td>Finance & Accounts</td></tr>
+          <tr><td>Shri A.K.R. Choudhary</td><td>CRO (Scale 8)</td><td>Risk Management</td></tr>
+          <tr><td>Shri Ajay Kumar Singh</td><td>CVO</td><td>Vigilance</td></tr>
+          <tr><td>Shri Anil Kuril</td><td>CGM – CISO</td><td>Information Security</td></tr>
+          <tr><td>Shri T.V. Venugopal</td><td>CGM – IT/Digital</td><td>IT & Digital Deployment</td></tr>
+          <tr><td>Shri Suresh Chandra Teli</td><td>CGM – HR</td><td>Human Resources & L&D</td></tr>
+          <tr><td>Shri Vasudevan Biju</td><td>CGM – Treasury</td><td>Treasury, Forex, International</td></tr>
+          <tr><td>Shri Kabir Bhattacharya</td><td>CGM – Corporate Strategy</td><td>Strategy & Business Excellence (signed TEJAS addendum)</td></tr>
+          <tr><td>Smt. Renu K. Nair</td><td>GM – Retail & CC</td><td>Retail Asset & Credit Card</td></tr>
+          <tr><td><strong>Shri S. Sakthivel</strong></td><td>GM – ZO Ernakulam</td><td>Kerala Zone (YOUR Zone)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ PERFORMANCE ══════════ -->
+<div class="tab-section" id="tab-perf">
+  <div class="sec-label">Section 04</div>
+  <h2 class="sec-heading">Bank Performance & Key Rates</h2>
+
+  <div class="stat-grid">
+    <div class="stat-card gold"><div class="stat-val">₹23.85L Cr</div><div class="stat-label">Total Business</div><div class="stat-growth up">↑ 5.78% YoY</div></div>
+    <div class="stat-card gold"><div class="stat-val">₹10.79L Cr</div><div class="stat-label">Global Advances</div><div class="stat-growth up">↑ 9.74% YoY</div></div>
+    <div class="stat-card gold"><div class="stat-val">₹13.07L Cr</div><div class="stat-label">Global Deposits</div><div class="stat-growth up">↑ 2.72% YoY</div></div>
+    <div class="stat-card gold"><div class="stat-val">₹18,697 Cr</div><div class="stat-label">Net Profit FY26</div><div class="stat-growth up">↑ 3.95% YoY</div></div>
+    <div class="stat-card gold"><div class="stat-val">₹5,316 Cr</div><div class="stat-label">Q4 Profit (Record)</div><div class="stat-growth up">Highest ever</div></div>
+    <div class="stat-card gold"><div class="stat-val">35.20%</div><div class="stat-label">CASA Ratio</div><div class="stat-growth up">↑ 170 BPS</div></div>
+    <div class="stat-card gold"><div class="stat-val">18.10%</div><div class="stat-label">Capital Adequacy</div><div class="stat-growth up">vs 11.50% reqt ✓</div></div>
+    <div class="stat-card gold"><div class="stat-val">₹5.98L Cr</div><div class="stat-label">RAM Advances</div><div class="stat-growth up">↑ 12.56% YoY</div></div>
+  </div>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">📈</div>Interest Rate Benchmarks</div>
+    <div class="kf-grid">
+      <div class="kf"><strong>EBLR (w.e.f 18.12.2025)</strong><span>8.00% = Repo 5.25% + Spread 2.75%</span></div>
+      <div class="kf"><strong>RBI Repo Rate</strong><span>5.25%</span></div>
+      <div class="kf"><strong>MCLR – Overnight (11.01.26)</strong><span>7.80%</span></div>
+      <div class="kf"><strong>MCLR – 1 Month</strong><span>8.05%</span></div>
+      <div class="kf"><strong>MCLR – 3 Month</strong><span>8.30%</span></div>
+      <div class="kf"><strong>MCLR – 6 Month</strong><span>8.45%</span></div>
+      <div class="kf"><strong>MCLR – 1 Year</strong><span>8.60%</span></div>
+      <div class="kf"><strong>MCLR – 2 Year</strong><span>8.75%</span></div>
+      <div class="kf"><strong>MCLR – 3 Year</strong><span>8.90%</span></div>
+      <div class="kf"><strong>Base Rate (01.01.2026)</strong><span>10.55%</span></div>
+      <div class="kf"><strong>BPLR (01.04.2020)</strong><span>13.25%</span></div>
+      <div class="kf"><strong>Home Loan Best Rate</strong><span>7.10% (CIBIL 800+, female, own property)</span></div>
+      <div class="kf"><strong>Education (PM VidyaLaxmi AAA)</strong><span>6.95% (EBLR – 1.05%)</span></div>
+      <div class="kf"><strong>PM Suryaghar Solar</strong><span>5.75% (EBLR – 2.25%)</span></div>
+      <div class="kf"><strong>Branches</strong><span>8,671 (incl. foreign)</span></div>
+      <div class="kf"><strong>ATMs</strong><span>8,300</span></div>
+      <div class="kf"><strong>BC Points</strong><span>26,541</span></div>
+      <div class="kf"><strong>Gold Loan Points</strong><span>1,675</span></div>
+      <div class="kf"><strong>MLPs</strong><span>138</span></div>
+      <div class="kf"><strong>RLPs</strong><span>143</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ SB PRODUCTS ══════════ -->
+<div class="tab-section" id="tab-sb">
+  <div class="sec-label">Section 05</div>
+  <h2 class="sec-heading">Savings Bank Products — All 18+</h2>
+  <div class="info-box tip"><div class="ib-icon">💡</div><p>SB interest rate: 2.75% p.a. for balances up to ₹10 Lakh. Interest credited half-yearly. Know all products — panel asks "name all SB products."</p></div>
+  <div class="prod-grid">
+    <div class="prod-card"><div class="prod-code">SBGEN</div><div class="prod-name">SB General</div><div class="prod-desc">Core SB product for all individuals. Standard features — debit card, EASE, cheque book.</div></div>
+    <div class="prod-card"><div class="prod-code">SBHNI</div><div class="prod-name">SB High Net Worth</div><div class="prod-desc">For HNI individuals. Premium debit card, dedicated RM, lifestyle benefits, enhanced interest.</div></div>
+    <div class="prod-card"><div class="prod-code">SBHNI Prime</div><div class="prod-name">SB HNI Prime</div><div class="prod-desc">Elite banking for ultra-HNI. Superior privileges over SBHNI. Top-tier service.</div></div>
+    <div class="prod-card"><div class="prod-code">SBPRE</div><div class="prod-name">SB Premium (Variant I)</div><div class="prod-desc">Min balance ₹15,000. Enhanced interest, priority service, exclusive debit card.</div></div>
+    <div class="prod-card"><div class="prod-code">UDSA</div><div class="prod-name">Union Digital Savings</div><div class="prod-desc">Fully digital, eKYC-based. No branch visit needed. "Where convenience meets smart banking."</div></div>
+    <div class="prod-card"><div class="prod-code">SBMUS</div><div class="prod-name">Union Muskaan (Minor)</div><div class="prod-desc">For children. Sole name for literate minors 10+. Guardian operates below 10. Empowers financial literacy.</div></div>
+    <div class="prod-card"><div class="prod-code">SBPEN</div><div class="prod-name">SB for Pensioners</div><div class="prod-desc">Zero balance. Free debit card + cheque book. For pension disbursement accounts.</div></div>
+    <div class="prod-card"><div class="prod-code">Union Samman</div><div class="prod-name">Union Samman (Pensioners)</div><div class="prod-desc">Premium pension SB. Enhanced benefits for retired individuals over SBPEN.</div></div>
+    <div class="prod-card"><div class="prod-code">SBNFD</div><div class="prod-name">Savings Flexi Deposit</div><div class="prod-desc">Auto-sweep above ₹25,000 to FD. Reverse sweep when SB falls below min. LIFO order.</div></div>
+    <div class="prod-card"><div class="prod-code">SBNFP</div><div class="prod-name">Savings Flexi Premium</div><div class="prod-desc">Higher-value auto-sweep for HNI, Govt bodies. Min ₹5 Lakh sweep threshold.</div></div>
+    <div class="prod-card"><div class="prod-code">SBZER</div><div class="prod-name">SB for Students</div><div class="prod-desc">Zero balance. For students. Instant debit card. Encourages financial literacy in youth.</div></div>
+    <div class="prod-card"><div class="prod-code">SBCHS</div><div class="prod-name">Co-op Housing Societies</div><div class="prod-desc">For RWAs, apartment owners, housing societies. Manages maintenance funds.</div></div>
+    <div class="prod-card"><div class="prod-code">SBCAP</div><div class="prod-name">Capital Gain SB</div><div class="prod-desc">For reinvesting capital gains under Sec 54/54B/54D/54F of IT Act. Avoids capital gains tax.</div></div>
+    <div class="prod-card"><div class="prod-code">BSBDA</div><div class="prod-name">Basic SB Deposit (BSBDA)</div><div class="prod-desc">Simplified KYC, no minimum balance. Only one per person across all banks.</div></div>
+    <div class="prod-card"><div class="prod-code">BSBDS</div><div class="prod-name">PMJDY (BSBDA Small)</div><div class="prod-desc">PM Jan Dhan Yojana. Self-certified photo + declaration. RuPay debit card. Zero balance. OD up to ₹10,000 after 6 months.</div></div>
+    <div class="prod-card"><div class="prod-code">Samriddhi</div><div class="prod-name">Union Samriddhi</div><div class="prod-desc">Exclusively for women. Enhanced interest, lifestyle services, priority banking. "Elevate your financial future."</div></div>
+    <div class="prod-card"><div class="prod-code">Udaan</div><div class="prod-name">Union Udaan</div><div class="prod-desc">For young professionals. Digital-first, lower minimum balance, instant card. First-job earners.</div></div>
+    <div class="prod-card"><div class="prod-code">MACT</div><div class="prod-name">MACT Claims Account</div><div class="prod-desc">For Motor Accident Claims Tribunal compensation. Restricted operations as per court direction.</div></div>
+  </div>
+
+  <div class="qa-item" style="margin-top:1rem;">
+    <div class="qa-question" onclick="toggleQA(this)">
+      <div class="qa-q-num">1</div>
+      <div class="qa-q-text"><span class="cat-badge cat-banking">SB Products</span>What is Union Muskaan? What are the rules for minor accounts?</div>
+      <i class="bi bi-chevron-down qa-chevron"></i>
+    </div>
+    <div class="qa-answer">
+      <span class="ans-label">✦ Model Answer</span>
+      <p><strong>Union Muskaan (SBMUS)</strong> — SB account for minors below 18 years.</p>
+      <ul>
+        <li><strong>Sole name (10+ years, literate):</strong> Minor opens and operates independently</li>
+        <li><strong>Guardian-operated:</strong> Natural guardian operates for minors below 10</li>
+        <li><strong>Date of birth noted</strong> on account opening form — verified with birth certificate</li>
+        <li><strong>Cheque book</strong> — if issued, stamp "Encashable by self at counter only"</li>
+        <li><strong>Withdrawal:</strong> Minor must personally visit branch</li>
+        <li><strong>No loan/premature payment</strong> until majority</li>
+        <li><strong>TD maturity date</strong> should not precede date of majority</li>
+        <li><strong>Contract by minor:</strong> Void ab-initio (cannot be ratified even after 18)</li>
+        <li>Per Section 26 NI Act: Minor can draw/endorse/negotiate cheques but NOT bound by them</li>
+        <li>Natural guardian (Hindu): Father → Mother (after father's death). Step-parents are NOT natural guardians.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ CA PRODUCTS ══════════ -->
+<div class="tab-section" id="tab-ca">
+  <div class="sec-label">Section 06</div>
+  <h2 class="sec-heading">Current Account Products — 5 Variants + Full Range</h2>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">💎</div>5 NEW CA Variants — Linked to Average Monthly Balance (AMB)</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Scheme</th><th>Code</th><th>Monthly Avg Balance</th><th>Target Customer</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Pearl</strong></td><td><code>CAPRL</code></td><td>₹50K to &lt;₹1 Lac</td><td>Micro/small businesses, proprietors, home-based enterprises, small retailers, service providers, start-ups, freelancers, local traders</td></tr>
+          <tr><td><strong>Emerald</strong></td><td><code>CAEMR</code></td><td>₹1 Lac to &lt;₹5 Lacs</td><td>Small & growing businesses, professionals, retail traders, franchise outlets, clinics, service establishments</td></tr>
+          <tr><td><strong>Ruby</strong></td><td><code>CARUB</code></td><td>₹5 Lacs to &lt;₹10 Lacs</td><td>Medium businesses, trading units, contractors, suppliers, hotels, restaurants, professional firms</td></tr>
+          <tr><td><strong>Sapphire</strong></td><td><code>CASAP</code></td><td>₹10 Lacs to &lt;₹25 Lacs</td><td>Established SMEs, large traders, distributors, educational institutions, hospitals, retail chains</td></tr>
+          <tr><td><strong>Diamond</strong></td><td><code>CADIA</code></td><td>≥ ₹25 Lacs</td><td>Large corporates, export-import firms, manufacturers, business houses, large educational groups</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="row g-2 mt-2">
+      <div class="col-6 col-md-3"><div class="info-box info"><div class="ib-icon">💳</div><p><strong>Benefits all tiers:</strong> Free cash handling, Free NEFT/RTGS/DD, Free cheque book, QR Sound Box, Discounted MDR, Concessional locker, Complimentary insurance, Premium debit card</p></div></div>
+      <div class="col-6 col-md-9"><div class="info-box tip"><div class="ib-icon">💡</div><p>Recommendation tip: Assess customer's monthly transaction volume and turnover. Pearl for kirana/local trader → Emerald for growing clinic/retail → Ruby for hotel/contractor → Sapphire for hospital/distributor → Diamond for corporate/exporter. Always link to Union e-Biz at opening.</p></div></div>
+    </div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-title"><div class="ci ci-blue">🏢</div>All CA Products</div>
+    <div class="prod-grid">
+      <div class="prod-card"><div class="prod-code">CDGEN</div><div class="prod-name">CA General</div><div class="prod-desc">Standard CA for all businesses. OD facility, cheque book, RTGS/NEFT, digital banking.</div></div>
+      <div class="prod-card"><div class="prod-code">UCCA</div><div class="prod-name">Union Classic CA</div><div class="prod-desc">Premium CA for businesses, corporates, institutions. Enhanced limits, priority service, dedicated RM.</div></div>
+      <div class="prod-card"><div class="prod-code">UMDCA</div><div class="prod-name">Union Micro Digital CA</div><div class="prod-desc">Small traders, micro business owners. Facilitates digital transition. No/very low minimum balance.</div></div>
+      <div class="prod-card"><div class="prod-code">UTCA</div><div class="prod-name">Union Trade CA</div><div class="prod-desc">Traders and trading companies. Higher limits, trade finance linkage, cash management.</div></div>
+      <div class="prod-card"><div class="prod-code">CDFFD</div><div class="prod-name">Current Flexi (Standard)</div><div class="prod-desc">Auto-sweep for NGOs, Trusts, Societies. Min ₹5L CA balance. Surplus to FD.</div></div>
+      <div class="prod-card"><div class="prod-code">CDFFP</div><div class="prod-name">Current Flexi (Premium)</div><div class="prod-desc">Higher-value auto-sweep variant for large entities and institutions.</div></div>
+      <div class="prod-card"><div class="prod-code">Unnati</div><div class="prod-name">Union Unnati (Women)</div><div class="prod-desc">CA for women entrepreneurs. Concession rates, critical illness cover, lifestyle benefits.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ MSME ══════════ -->
+<div class="tab-section" id="tab-msme">
+  <div class="sec-label">Section 07</div>
+  <h2 class="sec-heading">MSME Products & Classification</h2>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">📊</div>MSME Classification (w.e.f. 01-04-2025)</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Category</th><th>Investment (Plant & Machinery)</th><th>Turnover Limit</th></tr></thead>
+        <tbody>
+          <tr><td><strong>MICRO</strong></td><td class="good">Up to ₹2.5 Crore</td><td class="good">Up to ₹10 Crore</td></tr>
+          <tr><td><strong>SMALL</strong></td><td>Up to ₹25 Crore</td><td>Up to ₹100 Crore</td></tr>
+          <tr><td><strong>MEDIUM</strong></td><td>Up to ₹125 Crore</td><td>Up to ₹500 Crore</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="info-box warn"><div class="ib-icon">⚠</div><p><strong>Udyam Registration mandatory</strong> for MSME loans, PSL tagging, CGTMSE, interest subvention, Govt tenders. Free at udyamregistration.gov.in only. Beware of fake private portals. Verify via QR code + PAN/GST/Name match.</p></div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-title"><div class="ci ci-blue">🏭</div>All MSME Loan Products (24+)</div>
+    <div class="prod-grid">
+      <div class="prod-card"><div class="prod-name">Union MSME Suvidha</div><div class="prod-desc">Flagship WC + Term Loan for entrepreneurs. For all MSME needs.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Nari Shakti</div><div class="prod-desc">Women entrepreneurs (≥51% ownership). Min ₹2L. Attractive rates. STP available.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Ayushman Plus</div><div class="prod-desc">Healthcare sector — doctors, clinics, hospitals, pharmacies, diagnostic centres.</div></div>
+      <div class="prod-card"><div class="prod-name">Union MSE Support</div><div class="prod-desc">Quick support for Micro and Small enterprises. Streamlined processing.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Yuva Shakti</div><div class="prod-desc">Young entrepreneurs starting their business journey.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Contractor</div><div class="prod-desc">Contract businesses. BG, LC, WC. Professional support.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Solar</div><div class="prod-desc">For businesses installing solar panels. Green energy finance.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Equipment Finance</div><div class="prod-desc">Industrial vehicles, machinery, equipment. Capacity enhancement.</div></div>
+      <div class="prod-card"><div class="prod-name">Union MSME Superfast</div><div class="prod-desc">WC ₹10-₹100L for ETB MSMEs. STP/digital processing.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Progress</div><div class="prod-desc">Micro & Small businesses. "Small businesses nurture big dreams."</div></div>
+      <div class="prod-card"><div class="prod-name">Union Textile Scheme</div><div class="prod-desc">Yarn, fabric, garments, dyeing, weaving units.</div></div>
+      <div class="prod-card"><div class="prod-name">Union LAP (MSME)</div><div class="prod-desc">Loan Against Property for MSME — procurement, construction expenses.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Stand Up India</div><div class="prod-desc">SC/ST + Women first-time entrepreneurs. Mandatory 1 per branch. ₹10L–₹1Cr.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Parivahan</div><div class="prod-desc">Transport industry — fleet finance, truck loans, bus finance.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Professional</div><div class="prod-desc">CAs, doctors, lawyers, architects, consultants. Competitive rates.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Start Up</div><div class="prod-desc">Innovative startups — scalability and employment generation potential.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Rent Scheme</div><div class="prod-desc">Against rental income from residential/commercial property.</div></div>
+      <div class="prod-card"><div class="prod-name">Union MUDRA</div><div class="prod-desc">Shishu (≤₹50K) | Kishore (₹50K–₹5L) | Tarun (₹5L–₹10L) | Tarun Plus (₹10L–₹20L). ₹40.07 Lakh Cr disbursed nationally in 11 years.</div></div>
+      <div class="prod-card"><div class="prod-name">PM SVANidhi</div><div class="prod-desc">Street vendors. ₹10K→₹20K→₹50K. 7% subvention = effectively free. STP on EASE.</div></div>
+      <div class="prod-card"><div class="prod-name">PMEGP</div><div class="prod-desc">New enterprise setup. 15-35% subsidy. KVIC/DIC implemented. PSL eligible.</div></div>
+      <div class="prod-card"><div class="prod-name">Union MSME Salute</div><div class="prod-desc">Defence personnel turned entrepreneurs.</div></div>
+      <div class="prod-card"><div class="prod-name">Union Channel Finance</div><div class="prod-desc">Vendor/Dealer finance. Anchor/OEM backed. 7-180 days. NIL dealer margin. CMR-1 to CMR-4.</div></div>
+      <div class="prod-card"><div class="prod-name">E-NWR Finance</div><div class="prod-desc">Against Electronic Negotiable Warehouse Receipts for traders.</div></div>
+      <div class="prod-card"><div class="prod-name">PM Vishwakarma</div><div class="prod-desc">18 crafts. Tr-I ₹1L/18M | Tr-II ₹2L/30M. Rate 5% (Govt subvention 8%). Toolkit ₹15K. PSL.</div></div>
+    </div>
+    <div class="info-box tip mt-2"><div class="ib-icon">✅</div><p><strong>CGTMSE:</strong> Credit Guarantee Fund Trust for MSEs. Collateral-free up to ₹5 Crore. GoI + SIDBI jointly. Annual guarantee fee paid by bank/borrower. Critical for our PSL gap closure.</p></div>
+  </div>
+</div>
+
+<!-- ══════════ RETAIL LOANS ══════════ -->
+<div class="tab-section" id="tab-retail">
+  <div class="sec-label">Section 08</div>
+  <h2 class="sec-heading">Retail Loan Products & Interest Rates</h2>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">🏠</div>Home Loan ROI (w.e.f. 20.04.2026)</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>CIBIL Score</th><th>Male Rate</th><th>Female Rate</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td><strong>800 & above</strong></td><td class="good">7.15% (EBLR–0.85%)</td><td class="good">7.10% (EBLR–0.90%)</td><td>Best rates</td></tr>
+          <tr><td>750-799 / -1 / 1-5</td><td>7.35%</td><td>7.30%</td><td></td></tr>
+          <tr><td>700-749</td><td>7.75%</td><td>7.70%</td><td></td></tr>
+          <tr><td>680-699</td><td>8.00%</td><td>7.95%</td><td></td></tr>
+          <tr><td>650-679</td><td>8.85%</td><td>8.80%</td><td></td></tr>
+          <tr><td>Below 650</td><td>9.25%</td><td>9.20%</td><td></td></tr>
+          <tr><td>Govt/PSU (750+)</td><td colspan="2" class="good">7.15% (irrespective of loan amount)</td><td>Best for Govt employees</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="info-box info"><div class="ib-icon">ℹ</div><p>Female gets extra 5 bps if house is singly/jointly owned by her. Additional 5 bps if credit life policy assigned to bank. Add these for absolute best rate.</p></div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-title"><div class="ci ci-blue">📋</div>All Retail Loan Products</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Product</th><th>Rate</th><th>Key Features</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Home Loan</strong></td><td class="good">7.10% – 9.25%</td><td>EBLR linked | Max 30 yrs | Up to 90% property value | Prepayment free</td></tr>
+          <tr><td><strong>Vehicle Loan (New 4W)</strong></td><td>7.60% – 10.00%</td><td>Max 84 months | Up to 85% on-road price</td></tr>
+          <tr><td><strong>Green Vehicle (EV)</strong></td><td class="good">7.50% – 9.50%</td><td>25 bps concession for EVs | Sustainability push</td></tr>
+          <tr><td><strong>2-Wheeler</strong></td><td>11.10% – 12.10%</td><td>EBLR + 3.10% (CIBIL 700+)</td></tr>
+          <tr><td><strong>Education Loan (PM VidyaLaxmi AAA)</strong></td><td class="good">6.95%</td><td>IITs, IIMs, AIIMS level institutes</td></tr>
+          <tr><td><strong>Education Loan (PM VidyaLaxmi AA)</strong></td><td>7.20%</td><td>Premier national institutes</td></tr>
+          <tr><td><strong>Education (CGFSEL, Female up to ₹7.5L)</strong></td><td>9.50%</td><td>Female: EBLR + 1.50%</td></tr>
+          <tr><td><strong>Personal Loan (Salaried)</strong></td><td>8.75% – 12.55%</td><td>Max ₹20L | Min income ₹25K/month</td></tr>
+          <tr><td><strong>Union Miles (Mortgage/LAP)</strong></td><td>9.20% – 11.85%</td><td>60% of property value | Max 15 yrs</td></tr>
+          <tr><td><strong>Union Reverse Mortgage</strong></td><td>11.30% (Fixed)</td><td>Senior citizens 60+ | No EMI | Property mortgaged</td></tr>
+          <tr><td><strong>Union Cash (Pension Loan)</strong></td><td>~9.00%</td><td>Pensioners via UBI | Up to 18 months pension or ₹5L</td></tr>
+          <tr><td><strong>PM Suryaghar (Rooftop Solar)</strong></td><td class="good">5.75%</td><td>EBLR–2.25% | No collateral up to ₹10L | PSL Renewable Energy</td></tr>
+          <tr><td><strong>Digital Personal Loan (STP)</strong></td><td>EBLR linked</td><td>CIBIL ≥730 | Age 21-59 | Min income ₹3L/yr | Instant via EASE</td></tr>
+          <tr><td><strong>Digital Vehicle Loan (STP)</strong></td><td>EBLR linked</td><td>CIBIL ≥730 | Age 18-75 | Min income ₹3L/yr</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ DIGITAL ══════════ -->
+<div class="tab-section" id="tab-digital">
+  <div class="sec-label">Section 09</div>
+  <h2 class="sec-heading">Digital Banking — Complete Guide</h2>
+
+  <div class="row g-3 mb-3">
+    <div class="col-md-6">
+      <div class="card gold h-100">
+        <div class="card-title"><div class="ci ci-gold">📱</div>Union EASE App</div>
+        <div class="kf-grid" style="grid-template-columns:1fr 1fr;">
+          <div class="kf"><strong>Launched</strong><span>11 November 2025</span></div>
+          <div class="kf"><strong>Languages</strong><span>13</span></div>
+          <div class="kf"><strong>Type</strong><span>Container App (MB + UPI)</span></div>
+          <div class="kf"><strong>IMPS/day</strong><span>₹5 Lakh</span></div>
+          <div class="kf"><strong>NEFT/txn</strong><span>₹2 Lakh</span></div>
+          <div class="kf"><strong>RTGS/txn</strong><span>₹5 Lakh</span></div>
+          <div class="kf"><strong>Within bank (other a/c)</strong><span>₹10 Lakh/txn</span></div>
+          <div class="kf"><strong>Own accounts</strong><span>₹1.99 Crore/txn</span></div>
+          <div class="kf"><strong>Quick Transfer</strong><span>₹50,000/day</span></div>
+          <div class="kf"><strong>UPI per txn</strong><span>₹1 Lakh</span></div>
+          <div class="kf"><strong>Wrong logins → block</strong><span>3 attempts → 24 hrs</span></div>
+          <div class="kf"><strong>Cooling (beneficiary add)</strong><span>3 hrs; max ₹5,000</span></div>
+          <div class="kf"><strong>Session timeout</strong><span>120 seconds</span></div>
+          <div class="kf"><strong>PIN validity</strong><span>2 years (730 days)</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card teal h-100">
+        <div class="card-title"><div class="ci ci-teal">💬</div>UVConn — WhatsApp Banking</div>
+        <div class="kf-grid" style="grid-template-columns:1fr 1fr;">
+          <div class="kf"><strong>WhatsApp No.</strong><span>9666606060</span></div>
+          <div class="kf"><strong>Services</strong><span>73 services</span></div>
+          <div class="kf"><strong>Categories</strong><span>8</span></div>
+          <div class="kf"><strong>Languages</strong><span>7</span></div>
+        </div>
+        <p style="font-size:12px;color:var(--text);margin-top:.5rem;"><strong>8 Categories:</strong><br>1. Account Services (balance, mini-statement, interest cert, Re-KYC)<br>2. Loan Services (Home, Personal, Gold, MSME, Education, Vehicle)<br>3. Cheque Services (status, stop cheque, Positive Pay)<br>4. Govt & Tax (Form 15G/H, 16/16A, PPF, SSA, Pension Slip)<br>5. Credit Card (bill, block/unblock, Green PIN, apply, rewards)<br>6. Debit Card (block/unblock, hotlist, Green PIN, apply)<br>7. Account Settings (reset MPIN/TPIN, de-register, language)<br>8. Other (Doorstep Banking, EMI Calculator, ATM/Branch locator)</p>
+        <div class="info-box info mt-2"><div class="ib-icon">🔒</div><p><strong>3-Factor Auth:</strong> OTP (registration) → MPIN (enquiry) → TPIN (financial transactions)</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="card blue">
+        <div class="card-title"><div class="ci ci-blue">🏦</div>CBS — Finacle Key Menus</div>
+        <div style="font-size:12px;columns:2;column-gap:1rem;line-height:1.8;">
+          <code>HOAACSB</code> — SB Account Opening<br>
+          <code>HTM</code> — Transaction Maintenance<br>
+          <code>HPORDM</code> — NEFT/RTGS initiation<br>
+          <code>IMPS</code> — IMPS transactions<br>
+          <code>DCARD</code> — Debit Card issuance<br>
+          <code>DCBM</code> — Debit Card block/unblock<br>
+          <code>MOBREG</code> — Mobile banking registration<br>
+          <code>EBANKING</code> — Internet banking<br>
+          <code>FASTAG</code> — FASTag issuance/top-up<br>
+          <code>PLUSPAY</code> — Positive Pay (≥₹50K)<br>
+          <code>CASHCONF</code> — Cash confirmation<br>
+          <code>HRTGSV</code> — RTGS/NEFT verification<br>
+          <code>AADHAAR</code> — Aadhaar seeding<br>
+          <code>ASSP</code> — PMJJBY/PMSBY/APY<br>
+          <code>GBM</code> — Govt Business (PPF/SSA/Pension)
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card green">
+        <div class="card-title"><div class="ci ci-green">🪙</div>Digital Rupee (CBDC)</div>
+        <ul class="checklist">
+          <li>Legal tender issued by RBI in digital form — "Cash, but Digital!"</li>
+          <li>Interoperable with UPI — send to any UPI ID, scan any merchant QR</li>
+          <li>PINless payment up to ₹500 (max 3 transactions/day)</li>
+          <li>AutoLoad wallet — auto-loads from bank account when low</li>
+          <li>Special Purpose wallet for programmable payments (subsidies)</li>
+          <li>Available on Google Play and App Store (Union Bank Digital Rupee App)</li>
+          <li>Use cases: Shopping, Retail, Travel, Education, Healthcare</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card orange">
+    <div class="card-title"><div class="ci ci-purple">🌐</div>Internet Banking (FEBA) — Cooling Period</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Time After Beneficiary Add</th><th>Transaction Allowed</th></tr></thead>
+        <tbody>
+          <tr><td>0 – 30 minutes</td><td class="bad">❌ No transactions</td></tr>
+          <tr><td>30 minutes – 3 hours</td><td class="warn">₹25,000 maximum</td></tr>
+          <tr><td>3 – 24 hours</td><td class="warn">₹2,00,000 cumulative (incl. earlier ₹25K)</td></tr>
+          <tr><td>After 24 hours</td><td class="good">Full assigned limit</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="kf-grid mt-2">
+      <div class="kf"><strong>Login pwd validity</strong><span>730 days</span></div>
+      <div class="kf"><strong>Txn pwd validity</strong><span>360 days</span></div>
+      <div class="kf"><strong>Wrong attempts → lock</strong><span>4 wrong → account locked</span></div>
+      <div class="kf"><strong>Session timeout</strong><span>5 minutes</span></div>
+      <div class="kf"><strong>Active login</strong><span>At least once in 364 days</span></div>
+      <div class="kf"><strong>Default Retail limit</strong><span>₹5 Lakh | Corporate ₹25 Lakh</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ CARDS ══════════ -->
+<div class="tab-section" id="tab-cards">
+  <div class="sec-label">Section 10</div>
+  <h2 class="sec-heading">Debit Cards, Credit Cards & Union Rewardz</h2>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">💳</div>Debit Card — Features & Eligibility</div>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <h6 style="font-weight:800;color:var(--green);margin-bottom:.5rem;">✅ Eligible</h6>
+        <ul class="checklist">
+          <li>SB/CA individual accounts</li>
+          <li>NRI accounts, Staff OD, Pensioners</li>
+          <li>Partnership/HUF accounts</li>
+          <li>Minor (independent operations)</li>
+          <li>LLP/Pvt Ltd (board resolution)</li>
+          <li>PMJDY (RuPay card issued free)</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <h6 style="font-weight:800;color:var(--red);margin-bottom:.5rem;">❌ Not Eligible</h6>
+        <ul class="checklist">
+          <li>Insolvent persons</li>
+          <li>Inactive/Dormant accounts</li>
+          <li>Trust/Loan/CC accounts</li>
+          <li>Public Ltd Companies</li>
+          <li>Club/Society/Govt dept accounts</li>
+          <li>Illiterates (except PMJDY)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="kf-grid mt-2">
+      <div class="kf"><strong>Total variants</strong><span>39 variants across RuPay, VISA, MasterCard, JCB</span></div>
+      <div class="kf"><strong>Validity</strong><span>5 or 7 years (valid till last day of month)</span></div>
+      <div class="kf"><strong>Contactless (NFC/Tap)</strong><span>Up to ₹5,000/tap | ₹15,000/day | 5 txns/day</span></div>
+      <div class="kf"><strong>Accident Insurance</strong><span>₹2L (primary) | ₹1L (add-on) | Air accident: Signature ₹50L</span></div>
+      <div class="kf"><strong>AMC — Classic</strong><span>₹200 + GST</span></div>
+      <div class="kf"><strong>AMC — Platinum</strong><span>₹300 + GST</span></div>
+      <div class="kf"><strong>AMC — Signature</strong><span>₹400 + GST</span></div>
+      <div class="kf"><strong>AMC waived for</strong><span>BSBDA, Staff, 40+ POS/e-commerce txns in prev year</span></div>
+    </div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-title"><div class="ci ci-blue">💳</div>Credit Card — Eligibility & Features</div>
+    <div class="kf-grid">
+      <div class="kf"><strong>Min Annual Income</strong><span>₹4.80 Lakh/year</span></div>
+      <div class="kf"><strong>Min CIBIL Score</strong><span>700</span></div>
+      <div class="kf"><strong>Age (Salaried)</strong><span>18 to 65 years</span></div>
+      <div class="kf"><strong>PAN</strong><span>Mandatory</span></div>
+      <div class="kf"><strong>Credit Limit</strong><span>~20% of declared annual income</span></div>
+      <div class="kf"><strong>Add-on cards</strong><span>Max 3 (Spouse, Children, Parents)</span></div>
+      <div class="kf"><strong>Free credit period</strong><span>21-50 days on merchant transactions</span></div>
+      <div class="kf"><strong>Min due</strong><span>5% of outstanding</span></div>
+      <div class="kf"><strong>Cash advance limit</strong><span>Signature/Select: 40% | Platinum: 30% | Gold: 20%</span></div>
+      <div class="kf"><strong>EMI (min txn)</strong><span>₹5,000 | Tenors 3/6/9/12M | ROI 16% reducing</span></div>
+      <div class="kf"><strong>U-Secure Card (against FD)</strong><span>10% of TD | Min FD ₹50,000 | Auto-renewal</span></div>
+      <div class="kf"><strong>Billing date</strong><span>25th monthly | Payment due 14th/15th</span></div>
+    </div>
+  </div>
+
+  <div class="card green">
+    <div class="card-title"><div class="ci ci-green">⭐</div>Union Rewardz Program</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Card Type</th><th>Points Earning</th><th>Validity</th><th>Min Redemption</th></tr></thead>
+        <tbody>
+          <tr><td>Debit — Classic/Gold/Platinum</td><td>1 point / ₹100</td><td>3 years</td><td>100 points (first)</td></tr>
+          <tr><td>Debit — Signature</td><td class="good">4 points / ₹100</td><td>3 years</td><td>100 points (first)</td></tr>
+          <tr><td>Credit — Gold</td><td>1 point / ₹100</td><td>1 year</td><td>500 points</td></tr>
+          <tr><td>Credit — Platinum</td><td>2 points / ₹100</td><td>1 year</td><td>750 points</td></tr>
+          <tr><td>Credit — Signature/Select</td><td class="good">4 points / ₹100</td><td>1 year</td><td>1,000 points</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="info-box tip"><div class="ib-icon">⭐</div><p><strong>1 Reward Point = ₹0.25</strong> | Redeem at www.UnionRewardz.com | Helpline: 1800-108-8000 | NOT available: cash withdrawals, fuel, Executive Petrol/Corporate cards.</p></div>
+  </div>
+</div>
+
+<!-- ══════════ GOVT SCHEMES ══════════ -->
+<div class="tab-section" id="tab-schemes">
+  <div class="sec-label">Section 11</div>
+  <h2 class="sec-heading">Government Schemes — Complete Deep Dive</h2>
+
+  <!-- PMJJBY -->
+  <div class="scheme-card">
+    <div class="scheme-header" style="background:var(--green);">
+      <div style="font-size:24px;">🛡</div>
+      <div><h3>PMJJBY — PM Jeevan Jyoti Bima Yojana</h3><div class="scheme-sub">Life Insurance | Launched 9 May 2015 | TEJAS: 1 mark</div></div>
+    </div>
+    <div class="scheme-body">
+      <div class="scheme-row"><div class="scheme-key">Annual Premium</div><div class="scheme-val"><strong>₹436/year</strong> (revised from ₹330 on 01.06.2022). Auto-debit from SB account on 1 June.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Premium Breakdown</div><div class="scheme-val">Insurance (LIC): ₹289 | Bank admin charges: ₹11 | BC/Agent: ₹30 | <strong>Bank earns: ₹11/member/year</strong></div></div>
+      <div class="scheme-row"><div class="scheme-key">Cover</div><div class="scheme-val"><strong>₹2,00,000</strong> on death from ANY cause (accident + illness + natural). No exclusion on cause of death.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Eligibility</div><div class="scheme-val">Age <strong>18 to 50 years</strong> | SB account with Aadhaar linkage | Enrollment via ASSP menu (Finacle) or Union EASE</div></div>
+      <div class="scheme-row"><div class="scheme-key">Waiting Period</div><div class="scheme-val">30 days from enrollment for natural death | No waiting period for accidental death</div></div>
+      <div class="scheme-row"><div class="scheme-key">Coverage Period</div><div class="scheme-val">1 June to 31 May annually | Auto-renewed if consent given and balance available</div></div>
+      <div class="scheme-row"><div class="scheme-key">Claim Process</div><div class="scheme-val">Nominee → submit claim form + death cert to branch → Bank certifies → LIC pays ₹2L to nominee within 30 days</div></div>
+      <div class="scheme-row"><div class="scheme-key">Exit Conditions</div><div class="scheme-val">Can exit anytime (stop auto-debit). Re-join next year with full premium + good health declaration. Lapse if balance insufficient on 1 June.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Nomination</div><div class="scheme-val">Mandatory. Can be changed anytime. On death without nominee: legal heir with succession certificate.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Exclusion</div><div class="scheme-val">Suicide within 45 days of enrollment (treated separately). Otherwise NO exclusion on cause of death.</div></div>
+    </div>
+  </div>
+
+  <!-- PMSBY -->
+  <div class="scheme-card">
+    <div class="scheme-header" style="background:var(--red);">
+      <div style="font-size:24px;">⚡</div>
+      <div><h3>PMSBY — PM Suraksha Bima Yojana</h3><div class="scheme-sub">Accident Insurance | Launched 9 May 2015 | TEJAS: 1 mark</div></div>
+    </div>
+    <div class="scheme-body">
+      <div class="scheme-row"><div class="scheme-key">Annual Premium</div><div class="scheme-val"><strong>₹20/year</strong> (unchanged since 2015). Auto-debit 1 June from SB account.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Premium Breakdown</div><div class="scheme-val">Insurer gets ₹18 | Bank: ₹1 | BC/Agent: ₹1 | <strong>Bank earns: ₹1/member/year</strong></div></div>
+      <div class="scheme-row"><div class="scheme-key">Cover (Death/Total Disability)</div><div class="scheme-val"><strong>₹2,00,000</strong> — Accidental death OR permanent total disability (loss of both eyes/hands/feet or one eye + one limb)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Cover (Partial Disability)</div><div class="scheme-val"><strong>₹1,00,000</strong> — permanent partial disability (loss of one eye OR one hand/foot)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Eligibility</div><div class="scheme-val">Age <strong>18 to 70 years</strong> | SB account holder | Aadhaar linked</div></div>
+      <div class="scheme-row"><div class="scheme-key">What IS Covered</div><div class="scheme-val">Road accident, drowning, fire, snakebite, natural calamity, fall from height, electrocution, railway accident</div></div>
+      <div class="scheme-row"><div class="scheme-key">What is NOT Covered</div><div class="scheme-val">Self-inflicted injury, suicide, intoxication (alcohol/drugs), war, nuclear hazard, pre-existing disability, death from illness/old age</div></div>
+      <div class="scheme-row"><div class="scheme-key">Claim Process</div><div class="scheme-val">Claimant → FIR + post-mortem/disability cert + claim form → Bank certifies → Insurer pays within 30 days</div></div>
+      <div class="scheme-row"><div class="scheme-key">Exit / Lapse</div><div class="scheme-val">Stop auto-debit to exit. Insufficient balance on 1 June = lapse. Re-join next year with premium + good health declaration.</div></div>
+    </div>
+  </div>
+
+  <!-- APY -->
+  <div class="scheme-card">
+    <div class="scheme-header" style="background:var(--purple);">
+      <div style="font-size:24px;">🏦</div>
+      <div><h3>APY — Atal Pension Yojana</h3><div class="scheme-sub">Govt Pension | PFRDA | Launched 9 May 2015 | TEJAS: 3 marks (highest)</div></div>
+    </div>
+    <div class="scheme-body">
+      <div class="scheme-row"><div class="scheme-key">Eligibility</div><div class="scheme-val">Age <strong>18 to 40 years</strong> | Indian citizen | SB account + Aadhaar + mobile | NOT an income tax filer (from Oct 2022)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Pension Options</div><div class="scheme-val"><strong>₹1,000 / ₹2,000 / ₹3,000 / ₹4,000 / ₹5,000</strong> per month from age 60 (guaranteed, fixed)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Sample Contributions</div><div class="scheme-val">Age 18 → ₹42/month for ₹1,000 pension | Age 30 → ₹577/month for ₹5,000 pension | Age 40 → ₹1,454/month for ₹5,000 pension</div></div>
+      <div class="scheme-row"><div class="scheme-key">Spouse Benefit</div><div class="scheme-val">On subscriber's death, spouse receives same pension amount for life</div></div>
+      <div class="scheme-row"><div class="scheme-key">Nominee Benefit</div><div class="scheme-val">On death of both subscriber + spouse, nominee gets full accumulated corpus (₹8.5L for ₹5K pension option)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Tax Benefit</div><div class="scheme-val">Section 80CCD(1B) — additional ₹50,000 deduction (over and above ₹1.5L 80C limit). Total: ₹2L possible.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Premature Exit</div><div class="scheme-val">Only on death or terminal illness. Voluntary exit before 60: only own contributions + interest minus charges (not recommended)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Bank Commission</div><div class="scheme-val"><strong>₹120-₹150 per account</strong> per year as PFRDA onboarding incentive. High-volume enrollment = significant income.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Oct 2022 Amendment</div><div class="scheme-val">Income tax payers NOT eligible from 1 October 2022. If enrolled before that date, can continue.</div></div>
+    </div>
+  </div>
+
+  <!-- NPS -->
+  <div class="scheme-card">
+    <div class="scheme-header" style="background:var(--blue);">
+      <div style="font-size:24px;">📈</div>
+      <div><h3>NPS — National Pension System</h3><div class="scheme-sub">Market-linked Pension | PFRDA | All citizens 18-70 yrs</div></div>
+    </div>
+    <div class="scheme-body">
+      <div class="scheme-row"><div class="scheme-key">Account Types</div><div class="scheme-val"><strong>Tier I</strong> (pension, locked) and <strong>Tier II</strong> (voluntary savings, no lock-in, flexible)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Min Contribution</div><div class="scheme-val">Tier I: ₹500/contribution, ₹1,000/year minimum | Tier II: ₹250</div></div>
+      <div class="scheme-row"><div class="scheme-key">At Age 60</div><div class="scheme-val">Min 40% → buy annuity (monthly pension). Balance 60% → tax-free lump sum. Can continue till 75.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Tax Benefits</div><div class="scheme-val">80C (up to ₹1.5L) + 80CCD(1B) (extra ₹50K) + 80CCD(2) (employer contribution fully deductible). Total up to ₹2L.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Partial Withdrawal (Tier I)</div><div class="scheme-val">After 3 years | Max 25% of own contributions | Up to 3 times lifetime | Reasons: Children's education/marriage, house purchase, critical illness, disability, skill development</div></div>
+      <div class="scheme-row"><div class="scheme-key">Bank Charges (POP)</div><div class="scheme-val">Account opening ₹400 | Contribution 0.25% (min ₹20, max ₹25,000) | Annual maintenance ₹50</div></div>
+      <div class="scheme-row"><div class="scheme-key">NPS vs APY</div><div class="scheme-val">NPS: market-linked, higher potential, flexible, age 18-70. APY: fixed guaranteed, simpler, unorganized sector, age 18-40.</div></div>
+    </div>
+  </div>
+
+  <!-- PPF -->
+  <div class="scheme-card">
+    <div class="scheme-header" style="background:var(--green);">
+      <div style="font-size:24px;">🌿</div>
+      <div><h3>PPF — Public Provident Fund</h3><div class="scheme-sub">EEE Tax | 15-Year Lock-in | Min ₹500/yr</div></div>
+    </div>
+    <div class="scheme-body">
+      <div class="scheme-row"><div class="scheme-key">Interest Rate</div><div class="scheme-val"><strong>7.1% p.a.</strong> compounded annually. Credited 31 March. Calculated on min balance between 5th and last day of each month.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Min / Max Deposit</div><div class="scheme-val">₹500/year minimum | <strong>₹1,50,000/year maximum</strong> | Any number of installments (max 12 per year)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Tax Status</div><div class="scheme-val"><strong>EEE</strong> — Investment deductible (80C ₹1.5L), interest tax-free, maturity tax-free. Best tax-efficient investment for guaranteed returns.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Lock-in</div><div class="scheme-val"><strong>15 years minimum</strong>. Extend in 5-year blocks after maturity (with or without further contributions).</div></div>
+      <div class="scheme-row"><div class="scheme-key">Loan Against PPF</div><div class="scheme-val">From year 3 to year 6 | Max 25% of 2nd preceding year-end balance | Interest: PPF rate + 2% = 9.1% | Repay within 36 months</div></div>
+      <div class="scheme-row"><div class="scheme-key">Partial Withdrawal</div><div class="scheme-val">From <strong>7th financial year</strong> onwards | Once per year | 50% of relevant balance</div></div>
+      <div class="scheme-row"><div class="scheme-key">Premature Closure</div><div class="scheme-val">From <strong>5th year</strong> only: (1) Life-threatening illness of holder/spouse/children, (2) Higher education of holder/minor, (3) NRI status change. Penalty: 1% interest reduction from date of opening.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Finacle</div><div class="scheme-val">GBM module | One PPF per PAN | Opens under customer's CIF | Minor account by guardian (max ₹1.5L combined)</div></div>
+    </div>
+  </div>
+
+  <!-- SSA -->
+  <div class="scheme-card">
+    <div class="scheme-header" style="background:var(--rose);">
+      <div style="font-size:24px;">👧</div>
+      <div><h3>SSA — Sukanya Samriddhi Account</h3><div class="scheme-sub">For Girl Child | Beti Bachao Beti Padhao | Highest Rate 8.2%</div></div>
+    </div>
+    <div class="scheme-body">
+      <div class="scheme-row"><div class="scheme-key">Interest Rate</div><div class="scheme-val"><strong>8.2% p.a.</strong> — HIGHEST rate among all small savings schemes. Compounded annually.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Eligibility</div><div class="scheme-val">Girl child <strong>below 10 years</strong> | Indian resident | Parent/guardian opens | Max 2 accounts per family (max 3 for twin/triplet girl second)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Min / Max Deposit</div><div class="scheme-val">₹250/year minimum | <strong>₹1,50,000/year maximum</strong> | Max 12 installments/year</div></div>
+      <div class="scheme-row"><div class="scheme-key">Deposit Period</div><div class="scheme-val">Active deposits for <strong>15 years</strong> from opening. Account matures after <strong>21 years</strong> (or marriage after 18, whichever earlier).</div></div>
+      <div class="scheme-row"><div class="scheme-key">Tax Status</div><div class="scheme-val"><strong>EEE</strong> — Investment (80C ₹1.5L), interest tax-free, maturity tax-free.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Partial Withdrawal (Education)</div><div class="scheme-val">After girl turns 18 or passes 10th standard | <strong>50% of balance</strong> at end of preceding financial year | One time only</div></div>
+      <div class="scheme-row"><div class="scheme-key">Premature Closure (Marriage)</div><div class="scheme-val">1 month before OR 3 months after marriage | Only after girl turns 18</div></div>
+      <div class="scheme-row"><div class="scheme-key">Other Premature Closure</div><div class="scheme-val">After 5 years: (1) death of girl, (2) death of guardian (with 2% penalty), (3) NRI status of girl (no interest from date of change)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Non-deposit penalty</div><div class="scheme-val">₹50/year default to regularize | Account becomes irregular if min ₹250 not deposited</div></div>
+      <div class="scheme-row"><div class="scheme-key">Selling point</div><div class="scheme-val">₹12,500/month (₹1.5L/year) invested at birth = ₹70+ Lakh tax-free at age 21 — daughter's higher education + marriage fund.</div></div>
+    </div>
+  </div>
+
+  <!-- SCSS -->
+  <div class="scheme-card">
+    <div class="scheme-header" style="background:var(--orange);">
+      <div style="font-size:24px;">👴</div>
+      <div><h3>SCSS — Senior Citizens Savings Scheme</h3><div class="scheme-sub">Best Guaranteed Rate for Seniors | 8.2% Quarterly Payout | Max ₹30 Lakh</div></div>
+    </div>
+    <div class="scheme-body">
+      <div class="scheme-row"><div class="scheme-key">Interest Rate</div><div class="scheme-val"><strong>8.2% p.a.</strong> — quarterly payout (1st of April, July, October, January)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Eligibility</div><div class="scheme-val">Age <strong>60+</strong> | Age 55+ (retired under VRS/superannuation — within 1 month) | Age 50+ (retired defence — within 1 month)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Investment Limits</div><div class="scheme-val">Min ₹1,000 | <strong>Max ₹30,00,000</strong> (enhanced from ₹15L in Budget 2023)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Tenure</div><div class="scheme-val"><strong>5 years</strong> | Extendable by 3 more years (total 8 years max)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Tax Benefit</div><div class="scheme-val">80C deductible up to ₹1.5L | TDS on interest if >₹50,000/year (avoided by Form 15H)</div></div>
+      <div class="scheme-row"><div class="scheme-key">Premature Closure</div><div class="scheme-val">Before 1 year: No interest. 1-2 years: 1.5% deducted. 2-5 years: 1% deducted. Extension period: 1% deducted.</div></div>
+      <div class="scheme-row"><div class="scheme-key">Example Income</div><div class="scheme-val">₹25L invested → ₹25L × 8.2% / 4 = <strong>₹51,250/quarter = ₹17,083/month</strong> guaranteed income</div></div>
+    </div>
+  </div>
+
+  <!-- KVP & NSC -->
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="scheme-card">
+        <div class="scheme-header" style="background:var(--teal);">
+          <div style="font-size:20px;">📜</div>
+          <div><h3 style="font-size:14px;">KVP — Kisan Vikas Patra</h3><div class="scheme-sub">Money doubles in 9Y7M | No 80C</div></div>
+        </div>
+        <div class="scheme-body">
+          <div class="scheme-row"><div class="scheme-key">Rate</div><div class="scheme-val"><strong>7.5% p.a.</strong> compounded annually</div></div>
+          <div class="scheme-row"><div class="scheme-key">Maturity</div><div class="scheme-val"><strong>115 months (9Y7M)</strong> — money doubles</div></div>
+          <div class="scheme-row"><div class="scheme-key">Min/Max</div><div class="scheme-val">₹1,000 min | No maximum</div></div>
+          <div class="scheme-row"><div class="scheme-key">Tax (80C)</div><div class="scheme-val">❌ No 80C benefit. Interest is taxable. TDS applicable.</div></div>
+          <div class="scheme-row"><div class="scheme-key">Lock-in</div><div class="scheme-val"><strong>2.5 years</strong> (30 months). No premature encashment before this (except death/court order).</div></div>
+          <div class="scheme-row"><div class="scheme-key">Loan</div><div class="scheme-val">Can be pledged as collateral for bank loans. Strong security.</div></div>
+          <div class="scheme-row"><div class="scheme-key">Transferable</div><div class="scheme-val">Yes — to another person with bank/PO approval. On death to nominee.</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="scheme-card">
+        <div class="scheme-header" style="background:var(--blue-mid);">
+          <div style="font-size:20px;">📃</div>
+          <div><h3 style="font-size:14px;">NSC — National Savings Certificate</h3><div class="scheme-sub">5-Year | 80C | 7.7% — VIII Issue</div></div>
+        </div>
+        <div class="scheme-body">
+          <div class="scheme-row"><div class="scheme-key">Rate</div><div class="scheme-val"><strong>7.7% p.a.</strong> compounded semi-annually</div></div>
+          <div class="scheme-row"><div class="scheme-key">Maturity</div><div class="scheme-val"><strong>5 years</strong> — no premature encashment (except death/court order)</div></div>
+          <div class="scheme-row"><div class="scheme-key">Min/Max</div><div class="scheme-val">₹1,000 min | No maximum</div></div>
+          <div class="scheme-row"><div class="scheme-key">Tax (80C)</div><div class="scheme-val">✅ 80C up to ₹1.5L. Accrued interest also qualifies for 80C each year (except last year). Maturity: taxable.</div></div>
+          <div class="scheme-row"><div class="scheme-key">Interest</div><div class="scheme-val">Compounded — NOT paid out. Accrues and paid at maturity. No TDS (but declare in ITR).</div></div>
+          <div class="scheme-row"><div class="scheme-key">Loan</div><div class="scheme-val">Can be pledged as collateral for bank loans.</div></div>
+          <div class="scheme-row"><div class="scheme-key">HUF</div><div class="scheme-val">❌ HUF NOT eligible. Only individual accounts.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Comparison Table -->
+  <div class="card gold" style="margin-top:.75rem;">
+    <div class="card-title"><div class="ci ci-gold">📊</div>All Schemes — Master Comparison</div>
+    <div class="table-wrap">
+      <table class="comp-table">
+        <thead><tr><th>Scheme</th><th>Rate</th><th>Lock-in</th><th>80C</th><th>Interest Tax</th><th>Withdrawal</th><th>Commission/Mark</th></tr></thead>
+        <tbody>
+          <tr><td class="scheme-name">PMJJBY</td><td>₹436/yr premium</td><td>Annual</td><td>No</td><td>NA</td><td>On death — nominee gets ₹2L</td><td>₹11/member</td></tr>
+          <tr><td class="scheme-name">PMSBY</td><td>₹20/yr premium</td><td>Annual</td><td>No</td><td>NA</td><td>On accident — ₹2L / ₹1L</td><td>₹1/member</td></tr>
+          <tr><td class="scheme-name">APY</td><td>₹42-₹1,454/month</td><td>Till age 60</td><td>80CCD(1B) ₹50K</td><td>Taxable</td><td>Only death/terminal illness</td><td>₹120-₹150/acct</td></tr>
+          <tr><td class="scheme-name">NPS (Tier I)</td><td>Market-linked</td><td>Till age 60</td><td>₹1.5L+₹50K+empl</td><td>Annuity taxable</td><td>25% partial (3+ years)</td><td>POP: 0.25%</td></tr>
+          <tr><td class="scheme-name">PPF</td><td>7.1% p.a.</td><td>15 years</td><td>Yes ₹1.5L</td><td>Tax-free (EEE)</td><td>Partial yr 7+ | Loan yr 3-6</td><td>Govt spread</td></tr>
+          <tr><td class="scheme-name">SSA</td><td>8.2% p.a. (highest)</td><td>21 yrs / marriage 18+</td><td>Yes ₹1.5L</td><td>Tax-free (EEE)</td><td>50% edu after 18 | Full at 21</td><td>Govt spread</td></tr>
+          <tr><td class="scheme-name">SCSS</td><td>8.2% p.a. (quarterly)</td><td>5+3 years</td><td>Yes ₹1.5L</td><td>Taxable (Form 15H)</td><td>Premature with penalty</td><td>Govt spread</td></tr>
+          <tr><td class="scheme-name">KVP</td><td>7.5% p.a.</td><td>2.5 yrs (min)</td><td>No</td><td>Taxable</td><td>After 2.5 yrs; full at 115M</td><td>—</td></tr>
+          <tr><td class="scheme-name">NSC</td><td>7.7% p.a.</td><td>5 years</td><td>Yes ₹1.5L</td><td>Taxable</td><td>Only at maturity or death</td><td>—</td></tr>
+          <tr><td class="scheme-name">PM Vishwakarma</td><td>5% (Govt subs. 8%)</td><td>Till repaid</td><td>—</td><td>—</td><td>Term loan: 18M/30M EMI</td><td>Spread + PSL</td></tr>
+          <tr><td class="scheme-name">PM SVANidhi</td><td>7% subvention = Free</td><td>1 year per tranche</td><td>—</td><td>—</td><td>Weekly/monthly EMI</td><td>Spread + PSL</td></tr>
+          <tr><td class="scheme-name">PM Suryaghar</td><td>5.75% (EBLR-2.25%)</td><td>Loan tenure</td><td>—</td><td>—</td><td>EMI after moratorium</td><td>Spread + PSL</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ TEJAS ══════════ -->
+<div class="tab-section" id="tab-tejas">
+  <div class="sec-label">Section 12</div>
+  <h2 class="sec-heading">Union TEJAS Campaign — Complete Guide</h2>
+
+  <div class="row g-3 mb-3">
+    <div class="col-md-4"><div class="stat-card gold"><div class="stat-val">IC 102034-2026</div><div class="stat-label">Original Circular (02.04.2026)</div></div></div>
+    <div class="col-md-4"><div class="stat-card gold"><div class="stat-val">IC 102225-2026</div><div class="stat-label">Addendum (06.05.2026) — CGM Kabir Bhattacharya</div></div></div>
+    <div class="col-md-4"><div class="stat-card gold"><div class="stat-val">02 Apr – 30 Sep 2026</div><div class="stat-label">Campaign Period (6 months)</div></div></div>
+  </div>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">🏆</div>Branch Assessment Metrics — 100 Marks</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Parameter</th><th>Code</th><th>Marks</th><th>Key Metric</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Deposits</strong> (CA, Salary, TASC, Premium SB, RD, TD)</td><td>A</td><td><strong>20</strong></td><td>CA (₹5K+) = 6M | Premium SB = 6M | RD = 2M | RTD = 2M | Salary/Panchayat/TASC = 2+2M</td></tr>
+          <tr><td><strong>RAM Advances</strong> (Home, Vehicle, Agri, MSME)</td><td>B</td><td><strong>20</strong></td><td>Home Loan = 3M | Vehicle = 3M | Agri = 6M | MSME = 6M | Branch Activation = 2M</td></tr>
+          <tr><td><strong>Recovery</strong> (Small NPA ≤₹5 Lac)</td><td>C</td><td><strong>5</strong></td><td>1.5% monthly = 9% over campaign</td></tr>
+          <tr><td><strong>Digital Payment Solutions</strong> (POS + QR)</td><td>D</td><td><strong>5</strong></td><td>POS = 2.5M | QR Code = 2.5M</td></tr>
+          <tr><td><strong>Stress Portfolio</strong> 🆕 NEW</td><td>E</td><td><strong>10</strong></td><td>Within 100% ceiling = 10M | 101-115% = 8M | 116-130% = 5M | 131-140% = 3M</td></tr>
+          <tr><td><strong>Dormant Accounts Activation</strong></td><td>F</td><td><strong>5</strong></td><td>3% monthly = 18% over campaign</td></tr>
+          <tr><td><strong>Re-KYC (RKYC)</strong></td><td>G</td><td><strong>5</strong></td><td>Total RKYC done (2.5M) + RKYC/Total pendency (2.5M)</td></tr>
+          <tr><td><strong>C-KYC Upload within TAT</strong></td><td>H</td><td><strong>5</strong></td><td>≥95% = 5M | ≥90% = 4M | ≥80% = 3M | ≥70% = 2M | <70% = 0M</td></tr>
+          <tr><td><strong>Audit — COR Submission</strong> 🆕 NEW</td><td>I</td><td><strong>5</strong></td><td>Within timeline = 5M | +30 days = 2.5M | After 30 days = 0M</td></tr>
+          <tr><td><strong>Customer Complaints Reduction</strong> 🆕 NEW</td><td>J</td><td><strong>10</strong></td><td>Highest reducer = full marks. Others pro-rata. Compared to 31.03.2026 baseline + new complaints.</td></tr>
+          <tr><td><strong>Financial Inclusion</strong> (APY, PMSBY, PMJJBY, PMJDY, RuPay)</td><td>K</td><td><strong>10</strong></td><td>APY = 3M | PMJDY Activation = 3M | RuPay = 2M | PMSBY = 1M | PMJJBY = 1M</td></tr>
+          <tr style="background:#fdf6e3;"><td colspan="2"><strong>TOTAL</strong></td><td><strong>100</strong></td><td>Business = 50 marks | Compliance = 50 marks (equal weightage)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-title"><div class="ci ci-blue">🎯</div>Branch Campaign Targets (02.04.2026 – 30.09.2026)</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Parameter</th><th>Category</th><th>Per Month</th><th>6-Month Total</th></tr></thead>
+        <tbody>
+          <tr><td>CA (Avg bal ₹5,000+)</td><td>Medium & Small</td><td>5 A/cs</td><td>30 A/cs</td></tr>
+          <tr><td>CA (Avg bal ₹5 Lac+)</td><td>VLB & Large</td><td>3 A/cs</td><td>18 A/cs</td></tr>
+          <tr><td>Salary A/c</td><td>VLB & Large</td><td>40 A/cs</td><td>240 A/cs</td></tr>
+          <tr><td>Panchayat A/cs</td><td>Medium & Small</td><td>5 A/cs</td><td>30 A/cs</td></tr>
+          <tr><td>TASC A/cs</td><td>Medium & Small</td><td>3 A/cs</td><td>18 A/cs</td></tr>
+          <tr><td>Premium Savings A/c</td><td>Medium & Small</td><td>20 A/cs</td><td>120 A/cs</td></tr>
+          <tr><td>RD A/c (min ₹1,000/month)</td><td>Medium & Small</td><td>45 A/cs</td><td>270 A/cs</td></tr>
+          <tr><td>Retail TD (incremental)</td><td>Medium & Small</td><td>₹1 Cr</td><td>₹6 Cr</td></tr>
+          <tr><td>POS (new installations)</td><td>Medium & Small</td><td>5</td><td>30</td></tr>
+          <tr><td>QR Code (new activations)</td><td>Medium & Small</td><td>15</td><td>90</td></tr>
+          <tr><td>Small NPA A/cs reduction</td><td>All Branches</td><td>1.5% of Mar'26</td><td>9% reduction</td></tr>
+          <tr><td>Dormant to Active</td><td>All Branches</td><td>3% of total dormant</td><td>18% reduction</td></tr>
+          <tr><td>PMJDY inoperative activation</td><td>All Branches</td><td>4% of inoperative</td><td>24% activation</td></tr>
+          <tr><td>Housing Loan (>₹20L others)</td><td>Medium & Small</td><td>1 A/c</td><td>6 A/cs</td></tr>
+          <tr><td>Vehicle Loan (>₹10L others)</td><td>Medium & Small</td><td>2 A/cs</td><td>12 A/cs</td></tr>
+          <tr><td>Agri Loan (≥₹10L)</td><td>All Branches</td><td>4 A/cs</td><td>24 A/cs</td></tr>
+          <tr><td>MSME Loan (≥₹10L)</td><td>All Branches</td><td>4 A/cs</td><td>24 A/cs</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="qa-item">
+    <div class="qa-question" onclick="toggleQA(this)">
+      <div class="qa-q-num">1</div>
+      <div class="qa-q-text"><span class="cat-badge cat-current">TEJAS</span>What changed in the TEJAS addendum (IC 102225-2026)?</div>
+      <i class="bi bi-chevron-down qa-chevron"></i>
+    </div>
+    <div class="qa-answer">
+      <span class="ans-label">✦ Model Answer (Cite the Circular Precisely)</span>
+      <p>Sir, Information Circular 102225-2026 dated <strong>6 May 2026</strong> is the addendum to TEJAS campaign. Signed by <strong>Shri Kabir Bhattacharya, Chief General Manager, Corporate Strategy & Business Excellence Vertical.</strong></p>
+      <p><strong>Three key changes:</strong></p>
+      <ul>
+        <li><strong>Equal weightage</strong> introduced for business AND compliance parameters — reinforcing "Business First, Compliance Always"</li>
+        <li><strong>3 new compliance parameters added:</strong> (a) Reduction in Stressed Assets — 10 marks, (b) Submission of COR (Audit) within timeframe — 5 marks, (c) Reduction in Customer Complaints — 10 marks for branches, 8 marks for ZO/RO</li>
+        <li><strong>NPA targets recalibrated:</strong> Branch — 1.5% monthly of NPA accounts ≤₹5 Lakh = 9% over campaign. ZO/RO — 2% monthly recovery ≤₹5 Crore = 12% over campaign</li>
+        <li><strong>Health Insurance</strong> added to Ecosystem Hub/Business Centre performance alongside General Insurance</li>
+        <li>All changes effective from <strong>May 2026</strong> for performance assessment</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ PRACTICAL BANKING ══════════ -->
+<div class="tab-section" id="tab-practical">
+  <div class="sec-label">Section 13</div>
+  <h2 class="sec-heading">Practical Banking, KYC & Legal Framework</h2>
+
+  <div class="row g-3">
+    <div class="col-md-6">
+      <div class="qa-item">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <div class="qa-q-num">1</div>
+          <div class="qa-q-text"><span class="cat-badge cat-banking">Legal</span>What is SARFAESI? Is it applicable to Agricultural Land?</div>
+          <i class="bi bi-chevron-down qa-chevron"></i>
+        </div>
+        <div class="qa-answer">
+          <span class="ans-label">✦ Answer</span>
+          <p><strong>SARFAESI (Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002)</strong> — allows banks to recover loans by enforcing security interest WITHOUT civil court.</p>
+          <p>Powers: Take possession → Manage/transfer asset → Realise by sale/auction.</p>
+          <p><strong>NOT applicable to Agricultural Land:</strong> Section 31(i) — "provisions of this Act shall not apply to agricultural land." Banks cannot take possession or auction agri land under SARFAESI. Alternative recovery: Civil court suit, DRT, Lok Adalat, State Revenue Recovery Laws.</p>
+          <p>If agricultural land declared non-agricultural (NA), SARFAESI can apply. Threshold: ₹1 Lakh minimum NPA for SARFAESI.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="qa-item">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <div class="qa-q-num">2</div>
+          <div class="qa-q-text"><span class="cat-badge cat-banking">Legal</span>Banker-Customer Relationship — Rights and Duties</div>
+          <i class="bi bi-chevron-down qa-chevron"></i>
+        </div>
+        <div class="qa-answer">
+          <span class="ans-label">✦ Answer</span>
+          <p><strong>Relationships:</strong> Debtor-Creditor (deposits) | Creditor-Debtor (loans) | Agent-Principal (remittances) | Trustee-Beneficiary (safe custody)</p>
+          <p><strong>Duties of Banker:</strong> (1) Secrecy (Sec 13 BR Act) — disclose only per court order, IT Act, RBI Act, customer consent. (2) Honor cheques (Sec 31 NI Act) — sufficient balance, duly required. Extinguished by Garnishee/IT Attachment Order. (3) Submit statements. (4) Collect cheques/bills.</p>
+          <p><strong>Rights of Banker:</strong> (1) General Lien — retain goods till dues paid. (2) Set-off — combine debit+credit balances (prior notice; not term deposits). (3) Appropriation — Clayton's Rule (first debit = first credit chronologically). (4) Act per mandate.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="qa-item">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <div class="qa-q-num">3</div>
+          <div class="qa-q-text"><span class="cat-badge cat-banking">KYC</span>Special Customer Categories — KYC Rules</div>
+          <i class="bi bi-chevron-down qa-chevron"></i>
+        </div>
+        <div class="qa-answer">
+          <span class="ans-label">✦ Answer</span>
+          <ul>
+            <li><strong>Minor:</strong> Below 18. Contract void ab-initio. Sole account if literate and 10+. Natural guardian: Father → Mother. Step-parents NOT natural guardians.</li>
+            <li><strong>Illiterate:</strong> Thumb impression + photo. Must visit personally to withdraw.</li>
+            <li><strong>Visually Challenged:</strong> Fully competent to contract. All facilities must be provided — no discrimination.</li>
+            <li><strong>Purdanashin Woman:</strong> Extra precautions. Deed must be explained. She must understand and consent freely.</li>
+            <li><strong>PEP (Politically Exposed Persons):</strong> Heads of state, senior politicians, military officers, family members. Enhanced due diligence required.</li>
+            <li><strong>HUF:</strong> Managed by Karta (eldest male). No registration needed. Hindu law applies.</li>
+            <li><strong>Partnership:</strong> Min 2, max 200 partners. Unregistered = cannot sue others (can be sued). All partners sign account opening unless PoA.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="qa-item">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <div class="qa-q-num">4</div>
+          <div class="qa-q-text"><span class="cat-badge cat-banking">Cheques</span>Types of Cheques, Positive Pay and Cheque Return</div>
+          <i class="bi bi-chevron-down qa-chevron"></i>
+        </div>
+        <div class="qa-answer">
+          <span class="ans-label">✦ Answer</span>
+          <ul>
+            <li><strong>Open Cheque:</strong> Cash payable at counter</li>
+            <li><strong>Crossed (General):</strong> Must deposit in account — two parallel lines</li>
+            <li><strong>Account Payee:</strong> Only credit to named payee — non-transferable</li>
+            <li><strong>Stale Cheque:</strong> >3 months from date — bank returns it</li>
+            <li><strong>Post-dated:</strong> Cannot present before date written</li>
+            <li><strong>CTS (Cheque Truncation System):</strong> Physical cheque captured as image — electronic clearing. Clears T+0 or T+1.</li>
+            <li><strong>Positive Pay (PLUSPAY):</strong> Customer registers cheque details (no, date, payee, amount) for cheques ≥₹50,000 in advance. CTS cross-validates. Mismatch = flagged.</li>
+            <li><strong>Section 138 NI Act:</strong> Cheque dishonour = criminal offence. Imprisonment up to 2 years OR fine 2x amount.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">📊</div>Fund Transfer Comparison</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Mode</th><th>Settlement</th><th>Min Amount</th><th>Max Amount</th><th>Availability</th><th>Charges</th></tr></thead>
+        <tbody>
+          <tr><td><strong>NEFT</strong></td><td>Batch (half-hourly)</td><td>No minimum</td><td>No maximum</td><td>24×7</td><td>Usually free</td></tr>
+          <tr><td><strong>RTGS</strong></td><td>Real time</td><td class="good">₹2 Lakh</td><td>No maximum</td><td>24×7</td><td>Applicable</td></tr>
+          <tr><td><strong>IMPS</strong></td><td>Real time</td><td>₹1</td><td class="good">₹5 Lakh</td><td>24×7×365</td><td>Min charges</td></tr>
+          <tr><td><strong>UPI</strong></td><td>Real time</td><td>₹1</td><td class="good">₹1 Lakh (₹5L specific)</td><td>24×7×365</td><td>Free</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ NPA ══════════ -->
+<div class="tab-section" id="tab-npa">
+  <div class="sec-label">Section 14</div>
+  <h2 class="sec-heading">NPA, Priority Sector & Credit</h2>
+
+  <div class="card red">
+    <div class="card-title"><div class="ci ci-red">⚠</div>NPA — Classification & Provisioning</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Category</th><th>Definition</th><th>Provisioning (Secured)</th><th>Provisioning (Unsecured)</th></tr></thead>
+        <tbody>
+          <tr><td><strong>SMA-0</strong></td><td>Overdue 1-30 days</td><td colspan="2">Not NPA — early warning stage</td></tr>
+          <tr><td><strong>SMA-1</strong></td><td>Overdue 31-60 days</td><td colspan="2">Monitor closely — contact borrower</td></tr>
+          <tr><td><strong>SMA-2</strong></td><td>Overdue 61-90 days</td><td colspan="2">Urgent action — formal notice</td></tr>
+          <tr><td><strong>Sub-Standard</strong></td><td>NPA for ≤12 months</td><td class="warn">15%</td><td class="bad">25%</td></tr>
+          <tr><td><strong>Doubtful D1</strong></td><td>Sub-standard 12-24 months</td><td class="warn">25%</td><td class="bad">100%</td></tr>
+          <tr><td><strong>Doubtful D2</strong></td><td>Sub-standard 24-36 months</td><td class="warn">40%</td><td class="bad">100%</td></tr>
+          <tr><td><strong>Doubtful D3</strong></td><td>Sub-standard >36 months</td><td class="bad">100%</td><td class="bad">100%</td></tr>
+          <tr><td><strong>Loss Asset</strong></td><td>Uncollectible — identified by bank/auditors/RBI</td><td class="bad">100%</td><td class="bad">100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="info-box warn"><div class="ib-icon">📌</div><p><strong>NPA trigger:</strong> 90 days overdue for term loans | 2 crop seasons (short duration) or 1 crop season (long duration) for agri loans | Our branch NPA: ₹1.66 Cr (contained ✓)</p></div>
+  </div>
+
+  <div class="card teal">
+    <div class="card-title"><div class="ci ci-teal">⚖</div>NPA Recovery Tools — Ranked by Speed</div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Tool</th><th>Speed</th><th>Threshold</th><th>Applicable to</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Personal Recovery</strong></td><td class="good">0-30 days (fastest)</td><td>Any amount</td><td>All cooperative borrowers. No legal cost.</td></tr>
+          <tr><td><strong>Lok Adalat</strong></td><td class="good">30-90 days</td><td>Generally up to ₹20L</td><td>Pre-litigation settlement. Award = decree. Both parties agree.</td></tr>
+          <tr><td><strong>OTS (One Time Settlement)</strong></td><td>30-180 days</td><td>Any amount</td><td>When full recovery unlikely. Floor defined by RBI guidelines.</td></tr>
+          <tr><td><strong>SARFAESI Act</strong></td><td>6-18 months</td><td>Above ₹1 Lakh | Secured | Non-agri</td><td>60-day demand notice → Possession → Auction. Most powerful.</td></tr>
+          <tr><td><strong>DRT (Debt Recovery Tribunal)</strong></td><td>1-3 years</td><td>Above ₹20 Lakh</td><td>File Original Application → DRT decree → Recovery Officer.</td></tr>
+          <tr><td><strong>IBC (NCLT)</strong></td><td>180-330 days</td><td>Corporate NPAs</td><td>Large corporate insolvency. Resolution professional appointed.</td></tr>
+          <tr><td><strong>Civil Court</strong></td><td class="bad">3-7 years (slowest)</td><td>Any amount</td><td>Agricultural loans (SARFAESI excluded), unsecured loans.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card green">
+    <div class="card-title"><div class="ci ci-green">🎯</div>Priority Sector Lending (PSL)</div>
+    <div class="kf-grid">
+      <div class="kf"><strong>Total PSL Target</strong><span>40% of ANBC (Adjusted Net Bank Credit) or CEOBE, whichever higher</span></div>
+      <div class="kf"><strong>Agriculture</strong><span>18% (of which 10% to Small/Marginal Farmers)</span></div>
+      <div class="kf"><strong>Micro Enterprises</strong><span>7.5% of ANBC</span></div>
+      <div class="kf"><strong>Weaker Sections</strong><span>12% of ANBC</span></div>
+      <div class="kf"><strong>Shortfall penalty</strong><span>Transfer to RIDF (Rural Infrastructure Dev Fund) at lower interest — cost to bank</span></div>
+      <div class="kf"><strong>Our PSL gap</strong><span>₹17.14 Cr — Action: KCC, PM Vishwakarma, MSME, SHG, Education loans, PM Suryaghar</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ HR Q&A ══════════ -->
+<div class="tab-section" id="tab-hr">
+  <div class="sec-label">Section 15</div>
+  <h2 class="sec-heading">HR & Management Q&A — All Scenarios</h2>
+
+  <div class="qa-item"><div class="qa-question" onclick="toggleQA(this)"><div class="qa-q-num">1</div><div class="qa-q-text"><span class="cat-badge cat-hr">HR</span>Why do you want to be Scale-I? Why should we promote you?</div><i class="bi bi-chevron-down qa-chevron"></i></div>
+  <div class="qa-answer"><span class="ans-label">✦ Answer</span>
+  <p>Sir, my journey as a CSA has given me a solid foundation in branch operations, KYC, credit, and customer service. But I see a larger opportunity as a Scale-I officer.</p>
+  <p><strong>Three specific reasons why I am ready:</strong></p>
+  <ul>
+    <li><strong>Business contribution:</strong> Our retail advances are ₹17.96 Cr above target — I actively assisted in home loan counselling, digital onboarding, and debit/credit card cross-selling.</li>
+    <li><strong>Gap awareness:</strong> I know our PSL is short by ₹17.14 Cr. As an officer, I have a plan — KCC camps, PM Vishwakarma for artisans, MSME drives, SHG linkage. A CSA cannot initiate these at full scale.</li>
+    <li><strong>Digital leadership:</strong> I mastered Union EASE, UVConn, and TEJAS metrics before most peers. I conducted informal EASE demo sessions for customers — 3x stickiness vs non-digital customers.</li>
+  </ul>
+  <p>Union Bank has crossed ₹23.85 lakh crore business for the first time. I want to be part of this growth as an officer, not just an observer. I am ready.</p>
+  </div></div>
+
+  <div class="qa-item"><div class="qa-question" onclick="toggleQA(this)"><div class="qa-q-num">2</div><div class="qa-q-text"><span class="cat-badge cat-hr">HR</span>How will you handle an angry customer?</div><i class="bi bi-chevron-down qa-chevron"></i></div>
+  <div class="qa-answer"><span class="ans-label">✦ Answer</span>
+  <p>My 5-step process: <strong>(1) Listen</strong> — without interrupting. Active listening reduces anger by 50%. <strong>(2) Empathize</strong> — "I understand your concern, Sir/Ma'am. I take personal responsibility for resolving this." <strong>(3) Investigate</strong> — check Finacle, identify root cause. <strong>(4) Resolve</strong> — give clear timeline. Escalate to BM if beyond authority while keeping customer informed. <strong>(5) Follow up</strong> — log in complaint management system. Confirm closure.</p>
+  <p>"Customer is not an interruption to our work — they ARE our work." Under TEJAS, customer complaint reduction carries 10 marks — every complaint resolved is a score point.</p>
+  </div></div>
+
+  <div class="qa-item"><div class="qa-question" onclick="toggleQA(this)"><div class="qa-q-num">3</div><div class="qa-q-text"><span class="cat-badge cat-hr">HR</span>What is your 90-day CASA improvement plan?</div><i class="bi bi-chevron-down qa-chevron"></i></div>
+  <div class="qa-answer"><span class="ans-label">✦ Answer</span>
+  <p>Our CASA is ₹27.82 Cr (~26.2%) vs bank average 35.20%. Gap: ₹6.02 Cr from target. My plan:</p>
+  <p><strong>Month 1 — Quick wins:</strong> (1) Reactivate 10-15 dormant accounts/week — phone calls, home visits for elderly. Every dormant account reactivated = TEJAS F-parameter score + potential CASA. (2) Enroll ALL active SB accounts to Union EASE same day — digital customers maintain 3x higher balance. (3) Every new loan customer = mandatory SB account with min 1-EMI balance.</p>
+  <p><strong>Month 2 — Acquisition:</strong> (1) 5 organizations/week for salary account — schools, hospitals, factories in Vattiyoorkavu. Target 20 salary accounts/month (TEJAS target). (2) 2 PMJDY camps in nearby Panchayats = 30 new accounts per camp. (3) Kudumbashree SHG members for Union Samriddhi accounts (women's SB with enhanced benefits). (4) TASC accounts — visit local school trusts, religious bodies, apartment associations.</p>
+  <p><strong>Month 3 — Stickiness:</strong> APY/PMJJBY/PMSBY enrollment = regular auto-debit = positive SB balance maintenance. NACH mandates for EMI collection = borrowers maintain positive balance. Monitor: new CASA accounts/week, avg SB balance, dormant to active conversion rate, digital onboarding rate.</p>
+  <p><strong>Target:</strong> Close ₹6.02 Cr gap in 6 months = ₹1 Cr per month incremental CASA.</p>
+  </div></div>
+
+  <div class="qa-item"><div class="qa-question" onclick="toggleQA(this)"><div class="qa-q-num">4</div><div class="qa-q-text"><span class="cat-badge cat-hr">HR</span>What will you do if you discover a fraud in your branch?</div><i class="bi bi-chevron-down qa-chevron"></i></div>
+  <div class="qa-answer"><span class="ans-label">✦ Answer</span>
+  <p><strong>For customer-facing fraud (unauthorized debit):</strong> (1) Block card immediately (DCBM in Finacle or SMS 09223008486). (2) Pull transaction details — channel, time, IP. (3) Help customer file complaint at cybercrime.gov.in + FIR. (4) Report to bank's fraud management system. (5) Initiate chargeback. (6) Per RBI: if fraud due to bank negligence = zero liability to customer. Delayed reporting by customer increases their liability.</p>
+  <p><strong>For internal fraud (staff irregularity):</strong> (1) Immediately report to Branch Manager and Regional Office. (2) Do not disturb evidence. (3) CVO (Chief Vigilance Officer) informed. (4) Preliminary inquiry conducted. (5) RBI reporting if threshold crossed. (6) FIR by bank.</p>
+  <p><strong>Prevention is better:</strong> I proactively educate customers — "Bank never asks for OTP over phone." I display fraud awareness posters in branch. I verify signatures on all high-value cheques personally.</p>
+  </div></div>
+
+  <div class="qa-item"><div class="qa-question" onclick="toggleQA(this)"><div class="qa-q-num">5</div><div class="qa-q-text"><span class="cat-badge cat-hr">HR</span>Strengths and Weaknesses?</div><i class="bi bi-chevron-down qa-chevron"></i></div>
+  <div class="qa-answer"><span class="ans-label">✦ Answer</span>
+  <p><strong>Strengths:</strong> (1) Customer-centric — I genuinely enjoy solving problems. (2) Detail-oriented — zero KYC lapses in tenure. (3) Digital champion — first to master Union EASE in branch. (4) Data-driven — I track KPIs from My Dairy weekly. (5) Team player — I informally mentor new CSAs on Finacle menus and compliance.</p>
+  <p><strong>Weakness (framed as improvement):</strong> "I sometimes spend extra time verifying data multiple times to ensure accuracy — which occasionally delays processing. I am actively improving this by using Finacle's auto-validation features and pre-made checklists to balance thoroughness with speed."</p>
+  <p>Never say "I have no weaknesses." Always frame as an area of active improvement.</p>
+  </div></div>
+
+  <div class="qa-item"><div class="qa-question" onclick="toggleQA(this)"><div class="qa-q-num">6</div><div class="qa-q-text"><span class="cat-badge cat-hr">HR</span>How do you manage stress and pressure?</div><i class="bi bi-chevron-down qa-chevron"></i></div>
+  <div class="qa-answer"><span class="ans-label">✦ Answer</span>
+  <p>Sir, I actually perform well under pressure. Month-end and quarter-end are our peak periods. My approach: <strong>(1) Prioritize:</strong> Urgent customer requests first, then internal reconciliation. <strong>(2) Distribute:</strong> Communicate with colleagues to share workload — banking is a team sport. <strong>(3) Prepare:</strong> If I am organized in daily work, pressure periods become manageable. I maintain a daily task register — nothing is left to memory. <strong>(4) Stay calm:</strong> A calm banker makes fewer errors. I consciously slow down when pressure is highest.</p>
+  <p>Personal stress relief: [reading/exercise/family time] — keeps me recharged for the next day.</p>
+  </div></div>
+
+  <div class="qa-item"><div class="qa-question" onclick="toggleQA(this)"><div class="qa-q-num">7</div><div class="qa-q-text"><span class="cat-badge cat-hr">HR</span>A customer lost ₹50,000 through a fraud. What do you do step by step?</div><i class="bi bi-chevron-down qa-chevron"></i></div>
+  <div class="qa-answer"><span class="ans-label">✦ Answer</span>
+  <ul>
+    <li><strong>Step 1 — Empathize & immediately block card/account:</strong> "Sir, I will personally handle this right now." DCBM in Finacle to block debit card. Suspend IB if compromised.</li>
+    <li><strong>Step 2 — Get transaction details:</strong> Finacle last 30 transactions. Identify fraudulent transaction — time, channel (UPI/ATM/IB), amount.</li>
+    <li><strong>Step 3 — Complaint filing:</strong> Written complaint at branch + cybercrime.gov.in + FIR at police station.</li>
+    <li><strong>Step 4 — RBI Customer Liability:</strong> Bank negligence = zero customer liability. Third-party breach within 3 working days of reporting = zero liability. Liability increases with delay.</li>
+    <li><strong>Step 5 — Internal reporting:</strong> Fraud Management System. Initiate chargeback (card fraud). Coordinate with Digital Banking team.</li>
+    <li><strong>Step 6 — Resolution TAT:</strong> Card disputes 7-10 working days. Give reference number. Update customer regularly.</li>
+  </ul>
+  </div></div>
+</div>
+
+<!-- ══════════ TIPS ══════════ -->
+<div class="tab-section" id="tab-tips">
+  <div class="sec-label">Section 16</div>
+  <h2 class="sec-heading">Interview Tips, Checklist & Rapid Fire</h2>
+
+  <div class="card gold">
+    <div class="card-title"><div class="ci ci-gold">🎭</div>Body Language & Presentation</div>
+    <div class="dd-grid">
+      <div class="dos-box">
+        <h5>✅ DO THESE</h5>
+        <ul>
+          <li>Enter confidently, greet each panel member with eye contact</li>
+          <li>Sit upright, slight forward lean — shows engagement</li>
+          <li>Answer with data — "₹106.31 crore", not "about ₹1 crore"</li>
+          <li>Pause briefly before answering — shows you think before speaking</li>
+          <li>When challenged: "That's a valid point, Sir. Additionally..."</li>
+          <li>Thank all panel members at start AND end</li>
+          <li>Dress impeccably — formal, minimal accessories</li>
+          <li>Carry: ID card, all documents, note pad + pen</li>
+        </ul>
+      </div>
+      <div class="dont-box">
+        <h5>❌ AVOID THESE</h5>
+        <ul>
+          <li>One-word answers — "Yes / No / I don't know"</li>
+          <li>Looking at floor, fidgeting with pen/ring/watch</li>
+          <li>Badmouthing management or senior officers</li>
+          <li>Inflating branch figures you cannot justify</li>
+          <li>Asking about salary, posting, or benefits in interview</li>
+          <li>Generic textbook answers — personalize with branch data</li>
+          <li>Interrupting panel even if you know the answer</li>
+          <li>Saying "I don't know" without attempting an answer</li>
+        </ul>
+      </div>
+    </div>
+    <div class="info-box tip mt-3"><div class="ib-icon">💡</div><p><strong>When you don't know:</strong> "Sir, I believe it is approximately [X], though I'm not entirely certain of the exact figure. I will refer the relevant circular and ensure I have the precise answer." — Never say just "I don't know."</p></div>
+  </div>
+
+  <div class="card blue">
+    <div class="card-title"><div class="ci ci-blue">📋</div>Last-Night Master Checklist</div>
+    <ul class="checklist">
+      <li>MD & CEO: Shri Asheesh Pandey | EDs: Ranjan, Ramasubramanian, Rudra, Amresh Prasad | ZO Ernakulam GM: S. Sakthivel</li>
+      <li>Founded 11 Nov 1919 (Seth Sitaram Poddar) | Nationalized 19 July 1969 | Merger 1 April 2020</li>
+      <li>Andhra Bank (1923, Machilipatnam, Dr. B.P. Sitaramayya) + Corporation Bank (1906, Udupi)</li>
+      <li>First 100% CBS PSB: 16 March 2008 | Finacle 10 by Infosys | DC: Powai | DR: Bengaluru</li>
+      <li>FY26: Business ₹23.85L Cr | Profit ₹18,697 Cr | CASA 35.20% | CRAR 18.10%</li>
+      <li>EBLR 8.00% = Repo 5.25% + Spread 2.75% (w.e.f 18.12.2025) | MCLR 1Y 8.60%</li>
+      <li>Vattiyoorkavu 564443: Deposits ₹106.31 Cr | Advances ₹73.86 Cr | Retail above by ₹17.96 Cr | PSL gap –₹17.14 Cr</li>
+      <li>5 CA Variants: Pearl CAPRL | Emerald CAEMR | Ruby CARUB | Sapphire CASAP | Diamond CADIA</li>
+      <li>Union EASE: 11.11.2025 | 13 languages | IMPS ₹5L/day | UPI ₹1L/txn | Cooling: 3 hrs</li>
+      <li>UVConn: 9666606060 | 73 services | 8 categories | 7 languages | 3-factor auth</li>
+      <li>PMJJBY: ₹436/yr | ₹2L any-cause death | 18-50 yrs | Bank earns ₹11/member | TEJAS 1 mark</li>
+      <li>PMSBY: ₹20/yr | ₹2L accidental death + ₹1L partial | 18-70 yrs | TEJAS 1 mark</li>
+      <li>APY: ₹1K-₹5K/month pension from 60 | 18-40 yrs | NOT income tax filers (Oct 2022) | TEJAS 3 marks</li>
+      <li>PPF: 7.1% | 15-yr lock-in | EEE | Partial from yr 7 | Loan yr 3-6 at 9.1%</li>
+      <li>SSA: 8.2% (highest) | Girl below 10 | 21 yrs or marriage 18+ | EEE | ₹250-₹1.5L/yr</li>
+      <li>SCSS: 8.2% quarterly | Age 60+ | Max ₹30L | 5+3 yrs | 80C deductible</li>
+      <li>KVP: 7.5% | Doubles 115 months | No 80C | Lock-in 2.5 yrs</li>
+      <li>NSC: 7.7% | 5 yrs | 80C | Accrued interest also 80C</li>
+      <li>PM Vishwakarma: 5% (8% Govt subvention) | Tr-I ₹1L/18M | Tr-II ₹2L/30M | 18 crafts | PSL</li>
+      <li>PM SVANidhi: 7% subvention = free | ₹10K→₹20K→₹50K | Street vendors | STP on EASE</li>
+      <li>PM Suryaghar: 5.75% (EBLR-2.25%) | No collateral ₹10L | PSL Renewable Energy</li>
+      <li>TEJAS: 02.04-30.09.2026 | IC 102034/102225-2026 | CGM Kabir Bhattacharya | Stress 10M | COR 5M | Complaints 10M</li>
+      <li>TEJAS NPA: 1.5%/month = 9% reduction over campaign | Dormant: 3%/month = 18% | PMJDY: 4%/month = 24%</li>
+      <li>SARFAESI: NOT for agricultural land (Sec 31(i)) | ₹1L+ threshold | 60-day demand notice</li>
+      <li>Positive Pay: ₹50K+ | Finacle: PLUSPAY | DICGC: ₹5L per depositor per bank</li>
+      <li>Call Centre: 1800 22 22 44 | UVConn: 9666606060 | Card block SMS: 09223008486</li>
+    </ul>
+  </div>
+
+  <div class="card green">
+    <div class="card-title"><div class="ci ci-green">⚡</div>Rapid Fire — Key Numbers</div>
+    <div class="rf-grid">
+      <div class="rf-card"><div class="rf-q">Home Loan (CIBIL 800+, female)</div><div class="rf-a">7.10% (EBLR – 0.90%)</div></div>
+      <div class="rf-card"><div class="rf-q">Education (PM VidyaLaxmi AAA)</div><div class="rf-a">6.95% (EBLR – 1.05%)</div></div>
+      <div class="rf-card"><div class="rf-q">PM Suryaghar rate</div><div class="rf-a">5.75% (EBLR – 2.25%)</div></div>
+      <div class="rf-card"><div class="rf-q">PMJJBY premium → bank earns</div><div class="rf-a">₹436/yr → ₹11/member</div></div>
+      <div class="rf-card"><div class="rf-q">PMSBY premium → bank earns</div><div class="rf-a">₹20/yr → ₹1/member</div></div>
+      <div class="rf-card"><div class="rf-q">APY pension range</div><div class="rf-a">₹1K-₹5K/month from age 60</div></div>
+      <div class="rf-card"><div class="rf-q">PPF interest + lock-in</div><div class="rf-a">7.1% p.a. | 15 years | EEE</div></div>
+      <div class="rf-card"><div class="rf-q">SSA interest + eligibility</div><div class="rf-a">8.2% (highest) | Girl below 10</div></div>
+      <div class="rf-card"><div class="rf-q">SCSS rate + max</div><div class="rf-a">8.2% quarterly | ₹30 Lakh max</div></div>
+      <div class="rf-card"><div class="rf-q">KVP doubling period</div><div class="rf-a">115 months (9Y7M) | 7.5%</div></div>
+      <div class="rf-card"><div class="rf-q">NSC rate + lock-in</div><div class="rf-a">7.7% | 5 years | 80C ✓</div></div>
+      <div class="rf-card"><div class="rf-q">PMJDY OD facility</div><div class="rf-a">₹10,000 after 6 months satisfactory ops</div></div>
+      <div class="rf-card"><div class="rf-q">PM Vishwakarma rate</div><div class="rf-a">5% (Govt pays 8%) | 18 crafts | Tr-I ₹1L</div></div>
+      <div class="rf-card"><div class="rf-q">Positive Pay threshold</div><div class="rf-a">₹50,000+ | Finacle: PLUSPAY</div></div>
+      <div class="rf-card"><div class="rf-q">SARFAESI agri exclusion</div><div class="rf-a">Section 31(i) — agri land excluded</div></div>
+      <div class="rf-card"><div class="rf-q">TEJAS campaign period</div><div class="rf-a">02.04.2026 to 30.09.2026 (6 months)</div></div>
+      <div class="rf-card"><div class="rf-q">TEJAS NPA branch target</div><div class="rf-a">1.5%/month = 9% over campaign</div></div>
+      <div class="rf-card"><div class="rf-q">TEJAS compliance marks</div><div class="rf-a">Stress 10M | COR 5M | Complaints 10M</div></div>
+      <div class="rf-card"><div class="rf-q">FY26 Net Profit</div><div class="rf-a">₹18,697 Cr | ↑3.95% YoY</div></div>
+      <div class="rf-card"><div class="rf-q">CASA ratio FY26</div><div class="rf-a">35.20% | +170 BPS YoY</div></div>
+      <div class="rf-card"><div class="rf-q">Capital Adequacy FY26</div><div class="rf-a">18.10% vs 11.50% requirement</div></div>
+      <div class="rf-card"><div class="rf-q">5 CA Variant codes</div><div class="rf-a">CAPRL | CAEMR | CARUB | CASAP | CADIA</div></div>
+      <div class="rf-card"><div class="rf-q">Union EASE launch date</div><div class="rf-a">11 November 2025 (106th anniversary)</div></div>
+      <div class="rf-card"><div class="rf-q">UVConn number + services</div><div class="rf-a">9666606060 | 73 services | 8 cat | 7 lang</div></div>
+      <div class="rf-card"><div class="rf-q">EBLR formula</div><div class="rf-a">8.00% = Repo 5.25% + Spread 2.75%</div></div>
+      <div class="rf-card"><div class="rf-q">MCLR 1 Year</div><div class="rf-a">8.60% (from 11.01.2026)</div></div>
+      <div class="rf-card"><div class="rf-q">DICGC cover</div><div class="rf-a">₹5 Lakh per depositor per bank</div></div>
+      <div class="rf-card"><div class="rf-q">MD & CEO + ZO GM</div><div class="rf-a">Asheesh Pandey | S. Sakthivel (ZO Ernakulam)</div></div>
+      <div class="rf-card"><div class="rf-q">Bank founded + nationalized</div><div class="rf-a">11 Nov 1919 (S.S. Poddar) | 19 July 1969</div></div>
+      <div class="rf-card"><div class="rf-q">Merger date + banks</div><div class="rf-a">1 April 2020 | Andhra Bank + Corporation Bank</div></div>
+    </div>
+  </div>
+
+  <div class="closing-card">
+    <h3>🏆 Closing Statement — Say This Verbatim</h3>
+    <p><em>"Respected members of the panel, thank you for this enriching conversation. I am fully committed to Union Bank of India's 106-year legacy, our record FY26 performance, and our digital-first future. I pledge to uphold 'Business First, Compliance Always' and serve every customer as a 'Good Person to Bank With.' I am ready. I am committed. I will deliver."</em></p>
+    <br>
+    <p style="color:var(--gold-light);font-weight:700;">Vattiyoorkavu Branch | Code 564443 | ZO Ernakulam | AARAMBH 2026</p>
+  </div>
+</div>
+
+</div><!-- end main-content -->
+
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script>
+// Tab switching
+function showTab(name) {
+  document.querySelectorAll('.tab-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(b => b.classList.remove('active'));
+  const sec = document.getElementById('tab-' + name);
+  if (sec) sec.classList.add('active');
+  event.currentTarget.classList.add('active');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+// Q&A toggle
+function toggleQA(el) {
+  const answer = el.nextElementSibling;
+  const chevron = el.querySelector('.qa-chevron');
+  const isOpen = answer.classList.contains('open');
+  document.querySelectorAll('.qa-answer').forEach(a => a.classList.remove('open'));
+  document.querySelectorAll('.qa-chevron').forEach(c => c.classList.remove('open'));
+  if (!isOpen) { answer.classList.add('open'); if (chevron) chevron.classList.add('open'); }
+}
+
+// Back to top
+window.addEventListener('scroll', () => {
+  document.getElementById('btt').style.display = window.scrollY > 400 ? 'flex' : 'none';
+});
+
+// Search
+const searchData = [];
+document.querySelectorAll('.qa-question .qa-q-text, .card-title, .kf strong, .prod-name, .scheme-key, .rf-q, .stat-label, .tl-text, .person-name, .person-title').forEach(el => {
+  const text = el.textContent.trim();
+  if (text.length > 5) {
+    const tab = el.closest('.tab-section');
+    const tabId = tab ? tab.id.replace('tab-','') : '';
+    searchData.push({ text, tabId, el });
+  }
+});
+
+const inp = document.getElementById('searchInput');
+const res = document.getElementById('searchResults');
+inp.addEventListener('input', () => {
+  const q = inp.value.toLowerCase().trim();
+  if (q.length < 2) { res.style.display = 'none'; return; }
+  const matches = searchData.filter(d => d.text.toLowerCase().includes(q)).slice(0, 15);
+  if (matches.length === 0) { res.style.display = 'none'; return; }
+  res.innerHTML = matches.map((m, i) =>
+    `<div class="search-result-item" onclick="gotoResult(${i},'${m.tabId}')">
+       <span class="scat">[${m.tabId.toUpperCase()}]</span>${m.text.substring(0, 80)}${m.text.length > 80 ? '...' : ''}
+     </div>`
+  ).join('');
+  res.style.display = 'block';
+  res._matches = matches;
+});
+
+function gotoResult(idx, tabId) {
+  if (tabId) {
+    document.querySelectorAll('.tab-section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.nav-tab').forEach(b => b.classList.remove('active'));
+    const s = document.getElementById('tab-' + tabId);
+    if (s) s.classList.add('active');
+    const tabs = document.querySelectorAll('.nav-tab');
+    tabs.forEach(t => { if (t.getAttribute('onclick') && t.getAttribute('onclick').includes(tabId)) t.classList.add('active'); });
+  }
+  res.style.display = 'none';
+  inp.value = '';
+  const match = res._matches && res._matches[idx];
+  if (match && match.el) {
+    setTimeout(() => {
+      match.el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      match.el.style.background = 'rgba(200,166,75,.35)';
+      setTimeout(() => { match.el.style.background = ''; }, 2000);
+    }, 200);
+  }
+}
+
+document.addEventListener('click', e => {
+  if (!inp.contains(e.target) && !res.contains(e.target)) res.style.display = 'none';
+});
+inp.addEventListener('keydown', e => { if (e.key === 'Escape') res.style.display = 'none'; });
+</script>
+</body>
+</html>
